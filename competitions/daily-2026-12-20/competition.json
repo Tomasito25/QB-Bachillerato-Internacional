@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-20",
+  "code": "DIA-20261220",
+  "type": "daily",
+  "title": "Reto diario · 2026-12-20",
+  "createdBy": null,
+  "createdAt": "2026-12-20T04:31:28.938Z",
+  "filters": {},
+  "questionCount": 10,
+  "durationSec": 600,
+  "seed": "a6744f3d86c1d7d984de6267482b25abcdd7a9059ab14e91cb56df4874e842fe",
+  "questionIds": [
+    "e595c9aa-7fe6-5b69-9f67-bd3e9dc55204",
+    "09b0e325-d3c6-5da1-b16e-073c6cd38143",
+    "807e1a16-9aaf-541b-ba6e-154dbe7d90d6",
+    "633b0a70-717c-599c-8cbd-a2b61e8cbcd0",
+    "e818f042-fe17-54e9-86b7-bb486df58e27",
+    "da3c529d-07f6-4995-b6f3-2746e1861915",
+    "1cb71f8e-8f60-55e9-aab0-4ab98f5a70ab",
+    "d4230dc1-f604-50ee-aa8e-99b5b2f35e9e",
+    "1d4ef8a0-a6cf-54d9-bfc0-39b4a8ebc637",
+    "ae490272-47ff-59d6-9bfe-9b24ad5cdc82"
+  ],
+  "opensAt": "2026-12-20T00:00:00.000Z",
+  "closesAt": "2026-12-21T00:00:00.000Z",
+  "maxParticipants": null,
+  "invited": []
+}
