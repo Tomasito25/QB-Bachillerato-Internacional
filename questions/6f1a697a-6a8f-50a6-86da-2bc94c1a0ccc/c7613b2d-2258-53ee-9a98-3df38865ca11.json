@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "c7613b2d-2258-53ee-9a98-3df38865ca11",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué adaptación del espermatozoide le permite llegar al óvulo?",
-  "explanation": "El espermatozoide es pequeño y móvil; las mitocondrias aportan la energía para el batido del flagelo.",
+  "explanation": "Respuesta completa: Un flagelo, con muchas mitocondrias en la pieza intermedia que aportan ATP para el movimiento.\n\nEl espermatozoide es pequeño y móvil; las mitocondrias aportan la energía para el batido del flagelo.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:26.000Z",
-  "updatedAt": "2026-11-13T05:55:26.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "b",
-      "text": "Un flagelo, con muchas mitocondrias en la pieza intermedia que aportan ATP para el movimiento.",
+      "text": "Un flagelo impulsado por el ATP de las mitocondrias.",
       "correct": true
     },
     {

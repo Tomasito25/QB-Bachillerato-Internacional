@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "b451d068-e827-5067-9d02-339e3f0cb2d7",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué ventaja general aporta la compartimentación del citoplasma?",
-  "explanation": "Separar procesos evita interferencias entre reacciones incompatibles y permite condiciones distintas en cada compartimento.",
+  "explanation": "Respuesta completa: Permite mantener en cada compartimento las concentraciones de enzimas y sustratos y el pH más adecuados para cada proceso.\n\nSeparar procesos evita interferencias entre reacciones incompatibles y permite condiciones distintas en cada compartimento.",
   "images": [],
   "difficulty": 3,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:54:25.000Z",
-  "updatedAt": "2026-11-13T05:54:25.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "Permite mantener en cada compartimento las concentraciones de enzimas y sustratos y el pH más adecuados para cada proceso.",
+      "text": "Mantiene en cada compartimento las condiciones adecuadas.",
       "correct": true
     }
   ],

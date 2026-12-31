@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "5c598fd4-5e15-5b34-abbe-053aba8c5323",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Cómo se forma un enlace peptídico?",
-  "explanation": "El –OH del carboxilo y un –H del amino forman una molécula de agua, y queda un enlace C–N entre los dos aminoácidos.",
+  "explanation": "Respuesta completa: Por condensación entre el grupo carboxilo de un aminoácido y el grupo amino de otro, con liberación de agua.\n\nEl –OH del carboxilo y un –H del amino forman una molécula de agua, y queda un enlace C–N entre los dos aminoácidos.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:57.000Z",
-  "updatedAt": "2026-11-13T05:52:57.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Por condensación entre el grupo carboxilo de un aminoácido y el grupo amino de otro, con liberación de agua.",
+      "text": "Por condensación entre un grupo carboxilo y un grupo amino.",
       "correct": true
     },
     {

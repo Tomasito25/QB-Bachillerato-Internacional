@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "60151fa6-3aea-57bf-b941-540b98e9b915",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué es importante conservar la diversidad genética de una especie amenazada?",
   "explanation": "Con más variedad de alelos, es más probable que haya individuos con rasgos útiles ante un cambio. Las poblaciones con poca variación son muy vulnerables.",
   "images": [],
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:57.000Z",
-  "updatedAt": "2026-11-13T05:52:57.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "b",
-      "text": "Porque aumenta la probabilidad de que algunos individuos sobrevivan a enfermedades o cambios ambientales.",
+      "text": "Porque algunos individuos podrían sobrevivir a cambios ambientales.",
       "correct": true
     },
     {

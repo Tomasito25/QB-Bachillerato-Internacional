@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "190630d2-d8d8-5953-83eb-36d712ef4394",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué un aumento pequeño de temperatura aumenta mucho la velocidad de reacción?",
-  "explanation": "También aumenta la frecuencia de los choques, pero el efecto principal es el desplazamiento de la distribución de energías.",
+  "explanation": "Respuesta completa: Aumenta mucho la fracción de partículas con energía igual o superior a la de activación.\n\nTambién aumenta la frecuencia de los choques, pero el efecto principal es el desplazamiento de la distribución de energías.",
   "images": [],
   "difficulty": 3,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:44.000Z",
-  "updatedAt": "2026-11-13T05:50:44.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Aumenta mucho la fracción de partículas con energía igual o superior a la de activación.",
+      "text": "Más partículas superan la energía de activación.",
       "correct": true
     },
     {
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "Las partículas chocan con mejor orientación.",
+      "text": "Las partículas chocan siempre con la orientación correcta.",
       "correct": false
     }
   ],

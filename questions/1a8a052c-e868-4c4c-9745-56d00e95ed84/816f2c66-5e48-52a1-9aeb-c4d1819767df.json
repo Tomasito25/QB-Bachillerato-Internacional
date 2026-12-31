@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "816f2c66-5e48-52a1-9aeb-c4d1819767df",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿En qué se diferencia la evaporación de la ebullición?",
-  "explanation": "En la evaporación escapan las partículas de la superficie con más energía; en la ebullición se forman burbujas de vapor en todo el líquido.",
+  "explanation": "Respuesta completa: La evaporación ocurre solo en la superficie y a cualquier temperatura; la ebullición, en todo el líquido y a una temperatura concreta.\n\nEn la evaporación escapan las partículas de la superficie con más energía; en la ebullición se forman burbujas de vapor en todo el líquido.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:01.000Z",
-  "updatedAt": "2026-11-13T05:51:01.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "La evaporación ocurre solo en la superficie y a cualquier temperatura; la ebullición, en todo el líquido y a una temperatura concreta.",
+      "text": "La evaporación ocurre solo en la superficie y a cualquier temperatura.",
       "correct": true
     },
     {

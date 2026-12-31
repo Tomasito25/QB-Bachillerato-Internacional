@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "0d8983eb-2e19-51c3-8263-452dab7e793b",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿En qué se diferencian la señalización nerviosa y la hormonal?",
-  "explanation": "Ambos sistemas integran el funcionamiento de los órganos, pero con distintas velocidades, alcances y duraciones.",
+  "explanation": "Respuesta completa: La nerviosa es rápida y llega a destinos concretos por neuronas; la hormonal es más lenta, viaja por la sangre y sus efectos suelen durar más.\n\nAmbos sistemas integran el funcionamiento de los órganos, pero con distintas velocidades, alcances y duraciones.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -21,7 +21,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:55.000Z",
-  "updatedAt": "2026-11-13T05:51:55.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -32,7 +32,7 @@
     },
     {
       "id": "b",
-      "text": "La nerviosa es rápida y llega a destinos concretos por neuronas; la hormonal es más lenta, viaja por la sangre y sus efectos suelen durar más.",
+      "text": "La nerviosa es más rápida y la hormonal suele durar más.",
       "correct": true
     },
     {

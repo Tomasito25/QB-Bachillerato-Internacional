@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "7c54992d-4bf3-5225-b296-4a6c08d92d80",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Cómo se disponen los tejidos conductores en la raíz de una dicotiledónea?",
   "explanation": "En el tallo, los haces vasculares forman un anillo; en la raíz, los tejidos conductores ocupan el centro.",
   "images": [],
@@ -21,7 +21,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:42.000Z",
-  "updatedAt": "2026-11-13T05:53:42.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -42,7 +42,7 @@
     },
     {
       "id": "d",
-      "text": "En un cilindro central, con el xilema en forma de estrella y el floema entre sus brazos.",
+      "text": "En un cilindro central, con el xilema en forma de estrella.",
       "correct": true
     }
   ],

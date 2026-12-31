@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "90ab6399-497a-52f7-ac29-95e18e3e49fc",
-  "rev": 1,
+  "rev": 2,
   "statement": "Un lago grande apenas cambia de temperatura entre el día y la noche, mientras que el aire de alrededor varía mucho. ¿Cuál es la mejor explicación?",
-  "explanation": "Buena parte de la energía absorbida se emplea en romper puentes de hidrógeno en lugar de aumentar la energía cinética de las moléculas. Por eso hace falta mucha energía para cambiar su temperatura.",
+  "explanation": "Respuesta completa: Para calentar el agua hay que romper muchos puentes de hidrógeno, así que su capacidad calorífica específica es alta.\n\nBuena parte de la energía absorbida se emplea en romper puentes de hidrógeno en lugar de aumentar la energía cinética de las moléculas. Por eso hace falta mucha energía para cambiar su temperatura.",
   "images": [],
   "difficulty": 3,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:50.000Z",
-  "updatedAt": "2026-11-13T05:53:50.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "Para calentar el agua hay que romper muchos puentes de hidrógeno, así que su capacidad calorífica específica es alta.",
+      "text": "Su capacidad calorífica es alta por los puentes de hidrógeno.",
       "correct": true
     },
     {

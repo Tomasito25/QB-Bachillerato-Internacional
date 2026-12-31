@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "74615b92-208f-5c35-9dcf-6a529e559018",
-  "rev": 1,
+  "rev": 2,
   "statement": "En el proceso Haber se trabaja a unos $450\\,°\\text{C}$ aunque la reacción es exotérmica. ¿Por qué no se usa una temperatura más baja?",
-  "explanation": "Una temperatura baja daría más amoníaco en el equilibrio, pero se tardaría demasiado en alcanzarlo.",
+  "explanation": "Respuesta completa: Porque la velocidad sería demasiado baja; $450\\,°\\text{C}$ es un compromiso entre rendimiento y velocidad.\n\nUna temperatura baja daría más amoníaco en el equilibrio, pero se tardaría demasiado en alcanzarlo.",
   "images": [],
   "difficulty": 3,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:01.000Z",
-  "updatedAt": "2026-11-13T05:51:01.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "Porque la velocidad sería demasiado baja; $450\\,°\\text{C}$ es un compromiso entre rendimiento y velocidad.",
+      "text": "Porque la reacción sería demasiado lenta.",
       "correct": true
     }
   ],

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "94008be2-16a8-59c0-b6f8-4cf1f0af596d",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Dónde se suele medir el pulso con los dedos?",
-  "explanation": "El pulso es la onda de presión que recorre las arterias con cada latido; se nota donde una arteria pasa cerca de la piel sobre un hueso o un tejido firme.",
+  "explanation": "Respuesta completa: En la arteria radial de la muñeca o en la carótida del cuello.\n\nEl pulso es la onda de presión que recorre las arterias con cada latido; se nota donde una arteria pasa cerca de la piel sobre un hueso o un tejido firme.",
   "images": [],
   "difficulty": 1,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:50.000Z",
-  "updatedAt": "2026-11-13T05:53:50.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "b",
-      "text": "En la arteria radial de la muñeca o en la carótida del cuello.",
+      "text": "En la arteria radial de la muñeca.",
       "correct": true
     },
     {

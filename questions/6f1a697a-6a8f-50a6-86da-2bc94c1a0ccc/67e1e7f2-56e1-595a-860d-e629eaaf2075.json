@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "67e1e7f2-56e1-595a-860d-e629eaaf2075",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué es tan resistente la celulosa de la pared celular?",
-  "explanation": "En la beta-glucosa, cada monómero queda girado respecto al anterior y la cadena es recta. Las cadenas paralelas se unen por puentes de hidrógeno en microfibrillas de gran resistencia a la tensión.",
+  "explanation": "Respuesta completa: Sus cadenas rectas de beta-glucosa se disponen en paralelo y se unen por muchos puentes de hidrógeno, formando microfibrillas.\n\nEn la beta-glucosa, cada monómero queda girado respecto al anterior y la cadena es recta. Las cadenas paralelas se unen por puentes de hidrógeno en microfibrillas de gran resistencia a la tensión.",
   "images": [],
   "difficulty": 3,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:17.000Z",
-  "updatedAt": "2026-11-13T05:53:17.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Sus cadenas rectas de beta-glucosa se disponen en paralelo y se unen por muchos puentes de hidrógeno, formando microfibrillas.",
+      "text": "Sus cadenas rectas se unen por muchos puentes de hidrógeno.",
       "correct": true
     },
     {

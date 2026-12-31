@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "f619d092-a59e-5428-822f-53cd47aab6b9",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué los cristales iónicos son frágiles y se rompen al golpearlos?",
-  "explanation": "En los metales, en cambio, las capas pueden deslizarse sin romper el enlace metálico.",
+  "explanation": "Respuesta completa: Un golpe desplaza las capas de iones y quedan enfrentados iones de la misma carga, que se repelen.\n\nEn los metales, en cambio, las capas pueden deslizarse sin romper el enlace metálico.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:47.000Z",
-  "updatedAt": "2026-11-13T05:51:47.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "b",
-      "text": "Un golpe desplaza las capas de iones y quedan enfrentados iones de la misma carga, que se repelen.",
+      "text": "El golpe enfrenta iones de la misma carga.",
       "correct": true
     },
     {

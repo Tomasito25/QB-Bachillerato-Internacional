@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "276da864-bfcf-5bbd-8085-f0561b729e57",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué diferencia los gametos masculinos de los femeninos en la mayoría de los animales?",
   "explanation": "Por definición, el sexo masculino produce los gametos pequeños y móviles, y el femenino, los grandes.",
   "images": [],
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:06.000Z",
-  "updatedAt": "2026-11-13T05:52:06.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -35,12 +35,12 @@
     },
     {
       "id": "c",
-      "text": "Los masculinos tienen más cromosomas que los femeninos.",
+      "text": "Los masculinos tienen el doble de cromosomas que los femeninos.",
       "correct": false
     },
     {
       "id": "d",
-      "text": "Los masculinos son pequeños, móviles y muy numerosos; los femeninos, grandes, inmóviles y con reservas.",
+      "text": "Los masculinos son pequeños y móviles, y los femeninos, grandes.",
       "correct": true
     }
   ],

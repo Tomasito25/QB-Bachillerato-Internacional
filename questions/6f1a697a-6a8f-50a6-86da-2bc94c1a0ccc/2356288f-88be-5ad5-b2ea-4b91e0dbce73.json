@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "2356288f-88be-5ad5-b2ea-4b91e0dbce73",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué ocurre cuando una proteína se desnaturaliza?",
-  "explanation": "Calor o pH extremos rompen los enlaces débiles que mantienen la forma de la proteína. La secuencia de aminoácidos sigue igual.",
+  "explanation": "Respuesta completa: Pierde su forma tridimensional y, con ella, su función, aunque los enlaces peptídicos no se rompen.\n\nCalor o pH extremos rompen los enlaces débiles que mantienen la forma de la proteína. La secuencia de aminoácidos sigue igual.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:06.000Z",
-  "updatedAt": "2026-11-13T05:52:06.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -35,7 +35,7 @@
     },
     {
       "id": "c",
-      "text": "Pierde su forma tridimensional y, con ella, su función, aunque los enlaces peptídicos no se rompen.",
+      "text": "Pierde su forma tridimensional y su función.",
       "correct": true
     },
     {

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "11555843-5f16-55cc-b732-ce6c0952164c",
-  "rev": 1,
+  "rev": 2,
   "statement": "Tras regar un huerto con agua muy salada, las plantas se marchitan. ¿Cuál es la explicación?",
-  "explanation": "Sin agua suficiente, las vacuolas se encogen y los tejidos dejan de estar firmes.",
+  "explanation": "Respuesta completa: El agua del suelo se vuelve hipertónica, las células de la raíz pierden agua y la planta pierde turgencia.\n\nSin agua suficiente, las vacuolas se encogen y los tejidos dejan de estar firmes.",
   "images": [],
   "difficulty": 3,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:55.000Z",
-  "updatedAt": "2026-11-13T05:51:55.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "El agua del suelo se vuelve hipertónica, las células de la raíz pierden agua y la planta pierde turgencia.",
+      "text": "Las células de la raíz pierden agua por ósmosis.",
       "correct": true
     },
     {

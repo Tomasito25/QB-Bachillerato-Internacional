@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "514e5357-433b-5db3-9957-86a019bfd9bc",
-  "rev": 1,
+  "rev": 2,
   "statement": "Los antígenos del sistema ABO están en la superficie de los glóbulos rojos. ¿De qué tipo de moléculas se trata?",
-  "explanation": "Son proteínas de membrana con cadenas de glúcidos. La composición de esas cadenas define los grupos A, B y 0, y el sistema inmunitario las reconoce.",
+  "explanation": "Respuesta completa: Glicoproteínas con cadenas de glúcidos que permiten el reconocimiento celular.\n\nSon proteínas de membrana con cadenas de glúcidos. La composición de esas cadenas define los grupos A, B y 0, y el sistema inmunitario las reconoce.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:49.000Z",
-  "updatedAt": "2026-11-13T05:52:49.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "Glicoproteínas con cadenas de glúcidos que permiten el reconocimiento celular.",
+      "text": "Glicoproteínas que permiten el reconocimiento.",
       "correct": true
     },
     {

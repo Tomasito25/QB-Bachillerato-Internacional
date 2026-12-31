@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "aca2961b-2fc0-5ba8-b375-e1ecfbe47c54",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué caracteriza a los heterótrofos?",
-  "explanation": "Los animales, los hongos y muchas bacterias son heterótrofos. Digieren las moléculas obtenidas y las reorganizan en las suyas.",
+  "explanation": "Respuesta completa: Obtienen compuestos de carbono de otros organismos y los usan para fabricar los suyos.\n\nLos animales, los hongos y muchas bacterias son heterótrofos. Digieren las moléculas obtenidas y las reorganizan en las suyas.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:54:25.000Z",
-  "updatedAt": "2026-11-13T05:54:25.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "b",
-      "text": "Obtienen compuestos de carbono de otros organismos y los usan para fabricar los suyos.",
+      "text": "Obtienen compuestos de carbono de otros organismos.",
       "correct": true
     },
     {

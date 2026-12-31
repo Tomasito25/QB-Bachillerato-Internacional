@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "165e639a-7ad3-5e52-a15f-f6f30dd7cf2f",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué función tienen las acuaporinas?",
   "explanation": "Las acuaporinas permiten el paso rápido de moléculas de agua en una sola fila; abundan en células como las del túbulo renal o las raíces.",
   "images": [],
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:55.000Z",
-  "updatedAt": "2026-11-13T05:51:55.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "b",
-      "text": "Son canales proteicos que aumentan mucho la permeabilidad de la membrana al agua.",
+      "text": "Aumentan la permeabilidad de la membrana al agua.",
       "correct": true
     },
     {

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "655a75ef-dc7a-5aaf-8848-8e0688cfc931",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué representa un espectro de acción de la fotosíntesis?",
   "explanation": "Se parece al espectro de absorción de los pigmentos porque solo la luz absorbida impulsa la fotosíntesis. Los pigmentos accesorios amplían el intervalo útil.",
   "images": [],
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:17.000Z",
-  "updatedAt": "2026-11-13T05:53:17.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "La velocidad de la fotosíntesis con cada longitud de onda de la luz.",
+      "text": "La velocidad de la fotosíntesis con cada color de luz.",
       "correct": true
     },
     {
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "La cantidad de luz que absorbe cada pigmento.",
+      "text": "La cantidad de luz que absorbe cada pigmento de la hoja.",
       "correct": false
     },
     {

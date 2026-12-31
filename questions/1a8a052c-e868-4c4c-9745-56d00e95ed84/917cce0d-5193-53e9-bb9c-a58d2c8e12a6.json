@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "917cce0d-5193-53e9-bb9c-a58d2c8e12a6",
-  "rev": 1,
+  "rev": 2,
   "statement": "La combustión del papel es muy exotérmica, pero el papel no arde solo a temperatura ambiente. ¿Por qué?",
-  "explanation": "Una cerilla aporta la energía inicial; después, la energía liberada mantiene la reacción.",
+  "explanation": "Respuesta completa: Porque la energía de activación es alta y casi ninguna colisión la supera a temperatura ambiente.\n\nUna cerilla aporta la energía inicial; después, la energía liberada mantiene la reacción.",
   "images": [],
   "difficulty": 3,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:09.000Z",
-  "updatedAt": "2026-11-13T05:51:09.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "Porque la energía de activación es alta y casi ninguna colisión la supera a temperatura ambiente.",
+      "text": "Porque la energía de activación es alta.",
       "correct": true
     },
     {

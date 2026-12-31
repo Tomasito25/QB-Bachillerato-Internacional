@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "21270dd0-d7cf-5661-881b-8c9e8890882d",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Cómo se obtiene el bioetanol?",
-  "explanation": "Las levaduras convierten la glucosa en etanol y CO₂ en ausencia de oxígeno.",
+  "explanation": "Respuesta completa: Por fermentación de azúcares de plantas, como la caña de azúcar o el maíz.\n\nLas levaduras convierten la glucosa en etanol y CO₂ en ausencia de oxígeno.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:44.000Z",
-  "updatedAt": "2026-11-13T05:50:44.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "b",
-      "text": "Por fermentación de azúcares de plantas, como la caña de azúcar o el maíz.",
+      "text": "Por fermentación de azúcares.",
       "correct": true
     },
     {

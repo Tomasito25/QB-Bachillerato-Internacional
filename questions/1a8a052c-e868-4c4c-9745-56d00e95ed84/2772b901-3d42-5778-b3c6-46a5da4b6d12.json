@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "id": "2772b901-3d42-5778-b3c6-46a5da4b6d12",
-  "rev": 1,
-  "statement": "Las entalpías de combustión del metano y del etanol son $−890$ y $−1367 kJ mol-1$.",
+  "rev": 2,
+  "statement": "Las entalpías de combustión del metano y del etanol son $−890$ y $-1367\\,\\text{kJ mol}^{-1}$.",
   "images": [],
   "difficulty": 3,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:44.000Z",
-  "updatedAt": "2026-11-13T05:50:44.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "open",
   "modelAnswer": "",

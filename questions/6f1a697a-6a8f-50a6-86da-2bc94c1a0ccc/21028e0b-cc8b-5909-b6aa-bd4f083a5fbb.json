@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "21028e0b-cc8b-5909-b6aa-bd4f083a5fbb",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es la respiración celular?",
-  "explanation": "No hay que confundirla con la ventilación ni con el intercambio de gases: ocurre en todas las células vivas.",
+  "explanation": "Respuesta completa: La liberación controlada de energía de compuestos orgánicos para producir ATP.\n\nNo hay que confundirla con la ventilación ni con el intercambio de gases: ocurre en todas las células vivas.",
   "images": [],
   "difficulty": 1,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:06.000Z",
-  "updatedAt": "2026-11-13T05:52:06.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "La liberación controlada de energía de compuestos orgánicos para producir ATP.",
+      "text": "La liberación de energía para producir ATP.",
       "correct": true
     }
   ],

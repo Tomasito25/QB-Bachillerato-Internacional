@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "id": "0b4d488b-bb32-54e6-a259-97481f4296b2",
-  "rev": 1,
-  "statement": "Se calienta a ritmo constante una muestra de hielo desde $−20 °C$.\n\n![Curva de calentamiento de una muestra de hielo calentada a ritmo constante](qbimg:93498493339d34ef783f029ea1c331c3329c632d4bb6cdac3ec43b963b6db501)",
+  "rev": 2,
+  "statement": "Se calienta a ritmo constante una muestra de hielo desde $-20\\,°\\text{C}$.\n\n![Curva de calentamiento de una muestra de hielo calentada a ritmo constante](qbimg:93498493339d34ef783f029ea1c331c3329c632d4bb6cdac3ec43b963b6db501)",
   "images": [
     {
       "hash": "93498493339d34ef783f029ea1c331c3329c632d4bb6cdac3ec43b963b6db501",
@@ -28,7 +28,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:44.000Z",
-  "updatedAt": "2026-11-13T05:50:44.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "open",
   "modelAnswer": "",

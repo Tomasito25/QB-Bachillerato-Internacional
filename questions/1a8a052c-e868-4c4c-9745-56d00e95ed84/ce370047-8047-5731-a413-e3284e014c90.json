@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "ce370047-8047-5731-a413-e3284e014c90",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué el volumen medido de $1\\,\\text{mol}$ de amoníaco a temperatura baja y presión alta es menor que el que predice la ecuación de los gases ideales?",
-  "explanation": "El amoníaco forma puentes de hidrógeno; las atracciones reducen la presión que ejerce y el volumen que ocupa.",
+  "explanation": "Respuesta completa: Porque las fuerzas de atracción entre sus moléculas las acercan más de lo que supone el modelo.\n\nEl amoníaco forma puentes de hidrógeno; las atracciones reducen la presión que ejerce y el volumen que ocupa.",
   "images": [],
   "difficulty": 3,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:31.000Z",
-  "updatedAt": "2026-11-13T05:51:31.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Porque las fuerzas de atracción entre sus moléculas las acercan más de lo que supone el modelo.",
+      "text": "Porque sus moléculas se atraen entre sí.",
       "correct": true
     },
     {

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "4d2d4b53-0f39-5638-a033-1bf244768971",
-  "rev": 1,
+  "rev": 2,
   "statement": "Al cocer un huevo, la clara pasa de transparente a blanca y sólida, y al enfriarse no vuelve a su estado inicial. ¿Qué explica este cambio?",
-  "explanation": "La agitación térmica rompe los enlaces débiles; las cadenas desplegadas se unen entre sí al azar y ya no recuperan su forma original.",
+  "explanation": "Respuesta completa: El calor desnaturaliza la albúmina de forma irreversible: sus cadenas se despliegan y se enredan entre sí.\n\nLa agitación térmica rompe los enlaces débiles; las cadenas desplegadas se unen entre sí al azar y ya no recuperan su forma original.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:49.000Z",
-  "updatedAt": "2026-11-13T05:52:49.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "El calor desnaturaliza la albúmina de forma irreversible: sus cadenas se despliegan y se enredan entre sí.",
+      "text": "El calor desnaturaliza la albúmina de forma irreversible.",
       "correct": true
     },
     {
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "El calor hidroliza la albúmina en aminoácidos libres.",
+      "text": "El calor hidroliza la albúmina en sus aminoácidos, que quedan libres.",
       "correct": false
     }
   ],

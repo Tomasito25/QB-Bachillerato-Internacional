@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "99800990-6003-5ee4-a0cd-313607458d48",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué dos procesos de la meiosis generan variación genética?",
-  "explanation": "Con 23 pares de cromosomas, la orientación aleatoria por sí sola permite $2^{23}$ combinaciones, unos 8 millones.",
+  "explanation": "Respuesta completa: El sobrecruzamiento entre cromátidas de homólogos y la orientación aleatoria de los pares de homólogos en la metafase I.\n\nCon 23 pares de cromosomas, la orientación aleatoria por sí sola permite $2^{23}$ combinaciones, unos 8 millones.",
   "images": [],
   "difficulty": 3,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:57.000Z",
-  "updatedAt": "2026-11-13T05:53:57.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "La condensación de los cromosomas y la formación del huso.",
+      "text": "La condensación de los cromosomas y la formación del huso acromático.",
       "correct": false
     },
     {
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "El sobrecruzamiento entre cromátidas de homólogos y la orientación aleatoria de los pares de homólogos en la metafase I.",
+      "text": "El sobrecruzamiento y la orientación al azar de los homólogos.",
       "correct": true
     },
     {

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "41f338ab-34f0-5c08-95b7-033c869ed1a3",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es una aleación?",
-  "explanation": "El acero (hierro y carbono), el latón (cobre y cinc) y el bronce (cobre y estaño) son aleaciones.",
+  "explanation": "Respuesta completa: Una mezcla de un metal con otros metales o con no metales, como el carbono.\n\nEl acero (hierro y carbono), el latón (cobre y cinc) y el bronce (cobre y estaño) son aleaciones.",
   "images": [],
   "difficulty": 1,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:53.000Z",
-  "updatedAt": "2026-11-13T05:50:53.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -35,12 +35,12 @@
     },
     {
       "id": "c",
-      "text": "Una mezcla de un metal con otros metales o con no metales, como el carbono.",
+      "text": "Una mezcla de un metal con otros elementos.",
       "correct": true
     },
     {
       "id": "d",
-      "text": "Un compuesto iónico de dos metales.",
+      "text": "Un compuesto iónico formado por dos metales.",
       "correct": false
     }
   ],

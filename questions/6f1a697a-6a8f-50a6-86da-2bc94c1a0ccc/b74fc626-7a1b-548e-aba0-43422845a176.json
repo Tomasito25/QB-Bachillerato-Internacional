@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "b74fc626-7a1b-548e-aba0-43422845a176",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es la inmunidad de grupo?",
-  "explanation": "Si la mayoría es inmune, las cadenas de contagio se cortan y se protege a quien no puede vacunarse.",
+  "explanation": "Respuesta completa: La protección indirecta de las personas no inmunes cuando una gran parte de la población es inmune y el patógeno apenas puede propagarse.\n\nSi la mayoría es inmune, las cadenas de contagio se cortan y se protege a quien no puede vacunarse.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:54:25.000Z",
-  "updatedAt": "2026-11-13T05:54:25.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "b",
-      "text": "La protección indirecta de las personas no inmunes cuando una gran parte de la población es inmune y el patógeno apenas puede propagarse.",
+      "text": "La protección de los no inmunes cuando casi todos los demás lo son.",
       "correct": true
     },
     {

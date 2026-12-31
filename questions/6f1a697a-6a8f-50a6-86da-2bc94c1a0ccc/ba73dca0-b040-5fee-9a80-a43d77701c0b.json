@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "ba73dca0-b040-5fee-9a80-a43d77701c0b",
-  "rev": 1,
+  "rev": 2,
   "statement": "En un tratamiento de fecundación in vitro (FIV), ¿para qué se administran inyecciones de FSH?",
-  "explanation": "Antes se suele suprimir el ciclo natural. Después, una hormona similar a la LH hace madurar los ovocitos antes de recogerlos.",
+  "explanation": "Respuesta completa: Para que maduren varios folículos a la vez y se puedan recoger varios ovocitos.\n\nAntes se suele suprimir el ciclo natural. Después, una hormona similar a la LH hace madurar los ovocitos antes de recogerlos.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:54:33.000Z",
-  "updatedAt": "2026-11-13T05:54:33.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "b",
-      "text": "Para que maduren varios folículos a la vez y se puedan recoger varios ovocitos.",
+      "text": "Para que maduren varios folículos a la vez.",
       "correct": true
     },
     {

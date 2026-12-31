@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "12e2a59a-f6a9-5ba0-957a-cf1a1cd0995f",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es una sinapsis?",
-  "explanation": "En la sinapsis química, la señal pasa de una célula a otra mediante un neurotransmisor.",
+  "explanation": "Respuesta completa: La unión entre una neurona y otra neurona, o entre una neurona y una célula efectora, como una fibra muscular.\n\nEn la sinapsis química, la señal pasa de una célula a otra mediante un neurotransmisor.",
   "images": [],
   "difficulty": 1,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,13 +19,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:55.000Z",
-  "updatedAt": "2026-11-13T05:51:55.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "La unión entre una neurona y otra neurona, o entre una neurona y una célula efectora, como una fibra muscular.",
+      "text": "La unión entre una neurona y otra célula.",
       "correct": true
     },
     {
@@ -35,7 +35,7 @@
     },
     {
       "id": "c",
-      "text": "La vaina de mielina que rodea al axón.",
+      "text": "La vaina de mielina que rodea al axón de una neurona.",
       "correct": false
     },
     {

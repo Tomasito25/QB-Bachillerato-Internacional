@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "b8b02597-8e53-5a3d-9fff-e90ff0adeab5",
-  "rev": 1,
+  "rev": 2,
   "statement": "Si para A → B la variación de entalpía es $\\Delta H = +50\\,\\text{kJ}$, ¿cuál es para 2B → 2A?",
   "explanation": "Al invertir la ecuación cambia el signo; al multiplicarla por 2 se duplica el valor.",
   "images": [],
@@ -19,18 +19,18 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:31.000Z",
-  "updatedAt": "2026-11-13T05:51:31.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "$−100 kJ$",
+      "text": "$-100\\,\\text{kJ}$",
       "correct": true
     },
     {
       "id": "b",
-      "text": "$−50 kJ$",
+      "text": "$-50\\,\\text{kJ}$",
       "correct": false
     },
     {

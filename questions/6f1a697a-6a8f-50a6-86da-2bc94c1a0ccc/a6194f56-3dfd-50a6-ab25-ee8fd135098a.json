@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "a6194f56-3dfd-50a6-ab25-ee8fd135098a",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué papel tiene el ATP en las células?",
-  "explanation": "El ATP es una molécula de intercambio: se forma en la respiración y se hidroliza enseguida allí donde hace falta energía.",
+  "explanation": "Respuesta completa: Distribuye dentro de la célula la energía liberada en la respiración, para los procesos que la necesitan.\n\nEl ATP es una molécula de intercambio: se forma en la respiración y se hidroliza enseguida allí donde hace falta energía.",
   "images": [],
   "difficulty": 1,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,13 +19,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:57.000Z",
-  "updatedAt": "2026-11-13T05:53:57.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Distribuye dentro de la célula la energía liberada en la respiración, para los procesos que la necesitan.",
+      "text": "Distribuye la energía liberada en la respiración.",
       "correct": true
     },
     {

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "987db533-dfe6-572c-8b1f-ed5a0bec2b90",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué es importante que la acetilcolinesterasa degrade la acetilcolina en la hendidura sináptica?",
-  "explanation": "Si la acetilcolina se quedara unida a sus receptores, la estimulación sería continua.",
+  "explanation": "Respuesta completa: Para que la señal termine y la membrana postsináptica pueda responder a un nuevo impulso.\n\nSi la acetilcolina se quedara unida a sus receptores, la estimulación sería continua.",
   "images": [],
   "difficulty": 3,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:57.000Z",
-  "updatedAt": "2026-11-13T05:53:57.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Para que la señal termine y la membrana postsináptica pueda responder a un nuevo impulso.",
+      "text": "Para que la señal termine y pueda llegar otra.",
       "correct": true
     },
     {

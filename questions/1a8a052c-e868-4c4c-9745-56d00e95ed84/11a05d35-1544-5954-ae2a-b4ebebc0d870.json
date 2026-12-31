@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "11a05d35-1544-5954-ae2a-b4ebebc0d870",
-  "rev": 1,
+  "rev": 2,
   "statement": "En una reacción, la energía necesaria para romper los enlaces de los reactivos es $1200\\,\\text{kJ}$ y la liberada al formar los de los productos, $1500\\,\\text{kJ}$. ¿Cuál es $\\Delta H$?",
   "explanation": "$\\Delta H = 1200 - 1500 = -300\\,\\text{kJ}$: se libera más de lo que se absorbe.",
   "images": [],
@@ -20,18 +20,18 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:44.000Z",
-  "updatedAt": "2026-11-13T05:50:44.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "$−2700 kJ$",
+      "text": "$-2700\\,\\text{kJ}$",
       "correct": false
     },
     {
       "id": "b",
-      "text": "$−300 kJ$",
+      "text": "$-300\\,\\text{kJ}$",
       "correct": true
     },
     {

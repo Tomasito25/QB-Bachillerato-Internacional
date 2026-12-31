@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "54874ef3-37b0-568d-8449-8694d017b5b7",
-  "rev": 1,
+  "rev": 2,
   "statement": "Según la teoría de colisiones, ¿qué condiciones debe cumplir un choque para que haya reacción?",
-  "explanation": "La mayoría de los choques no producen reacción porque les falta energía u orientación.",
+  "explanation": "Respuesta completa: Que las partículas choquen con energía igual o superior a la de activación y con la orientación adecuada.\n\nLa mayoría de los choques no producen reacción porque les falta energía u orientación.",
   "images": [],
   "difficulty": 1,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:53.000Z",
-  "updatedAt": "2026-11-13T05:50:53.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -40,7 +40,7 @@
     },
     {
       "id": "d",
-      "text": "Que las partículas choquen con energía igual o superior a la de activación y con la orientación adecuada.",
+      "text": "Energía suficiente y orientación adecuada.",
       "correct": true
     }
   ],

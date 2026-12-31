@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "c160ea83-5b78-5d69-8ef6-5494bff341ce",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es la ósmosis?",
-  "explanation": "El agua se mueve hacia donde hay más solutos disueltos, porque allí hay menos moléculas de agua libres. No se gasta ATP.",
+  "explanation": "Respuesta completa: El movimiento neto de agua a través de una membrana parcialmente permeable desde la región de menor concentración de solutos a la de mayor concentración.\n\nEl agua se mueve hacia donde hay más solutos disueltos, porque allí hay menos moléculas de agua libres. No se gasta ATP.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:26.000Z",
-  "updatedAt": "2026-11-13T05:55:26.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "b",
-      "text": "El movimiento neto de agua a través de una membrana parcialmente permeable desde la región de menor concentración de solutos a la de mayor concentración.",
+      "text": "El movimiento neto de agua hacia donde hay más concentración de solutos.",
       "correct": true
     },
     {

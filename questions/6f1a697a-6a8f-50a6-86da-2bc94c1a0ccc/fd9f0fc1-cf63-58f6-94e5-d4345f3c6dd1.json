@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "fd9f0fc1-cf63-58f6-94e5-d4345f3c6dd1",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es el nicho ecológico de una especie?",
-  "explanation": "El nicho incluye las condiciones que tolera, los recursos que usa y sus relaciones con otras especies. El hábitat es solo una parte.",
+  "explanation": "Respuesta completa: Su papel en el ecosistema: dónde vive, de qué se alimenta y cómo interactúa con otras especies y con el medio.\n\nEl nicho incluye las condiciones que tolera, los recursos que usa y sus relaciones con otras especies. El hábitat es solo una parte.",
   "images": [],
   "difficulty": 1,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,13 +19,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:53.000Z",
-  "updatedAt": "2026-11-13T05:55:53.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Su papel en el ecosistema: dónde vive, de qué se alimenta y cómo interactúa con otras especies y con el medio.",
+      "text": "Su papel en el ecosistema y sus relaciones con el medio.",
       "correct": true
     },
     {
@@ -35,7 +35,7 @@
     },
     {
       "id": "c",
-      "text": "La región del mundo en la que se descubrió.",
+      "text": "La región del mundo en la que se descubrió por primera vez.",
       "correct": false
     },
     {

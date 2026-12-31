@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "id": "26a82c45-b668-599c-b859-5b3d0c158159",
-  "rev": 1,
-  "statement": "Se mide la entalpía de neutralización de dos ácidos con hidróxido de sodio: con ácido clorhídrico se obtiene $−57 kJ mol-1$ y con ácido etanoico, $−55 kJ mol-1$.",
+  "rev": 2,
+  "statement": "Se mide la entalpía de neutralización de dos ácidos con hidróxido de sodio: con ácido clorhídrico se obtiene $-57\\,\\text{kJ mol}^{-1}$ y con ácido etanoico, $-55\\,\\text{kJ mol}^{-1}$.",
   "images": [],
   "difficulty": 3,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:44.000Z",
-  "updatedAt": "2026-11-13T05:50:44.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "open",
   "modelAnswer": "",

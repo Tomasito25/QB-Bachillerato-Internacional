@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "948423db-9bd3-5bc8-a6b4-c47b5eca1b99",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué le ocurre a una célula vegetal en agua destilada?",
-  "explanation": "La pared ejerce una presión que se opone a la entrada de más agua. La turgencia mantiene firmes los tejidos no leñosos.",
+  "explanation": "Respuesta completa: Entra agua, la vacuola se hincha y la célula queda turgente, pero la pared impide que estalle.\n\nLa pared ejerce una presión que se opone a la entrada de más agua. La turgencia mantiene firmes los tejidos no leñosos.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:50.000Z",
-  "updatedAt": "2026-11-13T05:53:50.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "Entra agua, la vacuola se hincha y la célula queda turgente, pero la pared impide que estalle.",
+      "text": "Entra agua y la célula queda turgente.",
       "correct": true
     }
   ],

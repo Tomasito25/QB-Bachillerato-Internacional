@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "dccb7d6d-fc59-5c4b-a86b-85a47e209ccf",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué diferencia un compuesto de una mezcla?",
-  "explanation": "El agua siempre tiene dos átomos de H por cada O; el aire puede tener distintas proporciones de sus gases.",
+  "explanation": "Respuesta completa: En un compuesto los elementos están unidos químicamente en proporción fija; en una mezcla no hay enlace y la proporción puede variar.\n\nEl agua siempre tiene dos átomos de H por cada O; el aire puede tener distintas proporciones de sus gases.",
   "images": [],
   "difficulty": 1,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:38.000Z",
-  "updatedAt": "2026-11-13T05:51:38.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "En un compuesto los elementos están unidos químicamente en proporción fija; en una mezcla no hay enlace y la proporción puede variar.",
+      "text": "En un compuesto, los elementos están unidos en proporción fija.",
       "correct": true
     },
     {

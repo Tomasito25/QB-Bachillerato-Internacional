@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "21f202b5-fb86-501b-8ee8-27eaf01566a2",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es la producción primaria?",
-  "explanation": "Se mide como masa de carbono o de biomasa por unidad de área y de tiempo. Es alta en las selvas tropicales y baja en los desiertos y la tundra.",
+  "explanation": "Respuesta completa: La acumulación de compuestos de carbono en la biomasa de los autótrofos.\n\nSe mide como masa de carbono o de biomasa por unidad de área y de tiempo. Es alta en las selvas tropicales y baja en los desiertos y la tundra.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:06.000Z",
-  "updatedAt": "2026-11-13T05:52:06.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -40,7 +40,7 @@
     },
     {
       "id": "d",
-      "text": "La acumulación de compuestos de carbono en la biomasa de los autótrofos.",
+      "text": "La biomasa que acumulan los autótrofos.",
       "correct": true
     }
   ],

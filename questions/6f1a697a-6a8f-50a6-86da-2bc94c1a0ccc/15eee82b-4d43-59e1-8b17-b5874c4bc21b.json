@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "15eee82b-4d43-59e1-8b17-b5874c4bc21b",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué se condensan los cromosomas al comienzo de la división?",
-  "explanation": "El ADN se enrolla alrededor de histonas y se superenrolla. Los microtúbulos del huso mueven después los cromosomas.",
+  "explanation": "Respuesta completa: Para que las largas moléculas de ADN se puedan mover y repartir sin enredarse ni romperse.\n\nEl ADN se enrolla alrededor de histonas y se superenrolla. Los microtúbulos del huso mueven después los cromosomas.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:55.000Z",
-  "updatedAt": "2026-11-13T05:51:55.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Para que las largas moléculas de ADN se puedan mover y repartir sin enredarse ni romperse.",
+      "text": "Para que el ADN se reparta sin enredarse.",
       "correct": true
     },
     {

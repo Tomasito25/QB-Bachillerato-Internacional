@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "6c525856-555e-5747-9d94-78f13b00a5bd",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Para qué sirve un mesocosmos, como un frasco cerrado con agua, plantas acuáticas y pequeños animales?",
-  "explanation": "Es un modelo simplificado: permite repetir experimentos, aunque no reproduce toda la complejidad de un ecosistema real.",
+  "explanation": "Respuesta completa: Para investigar cómo afectan distintas variables a la estabilidad de un ecosistema en condiciones controladas.\n\nEs un modelo simplificado: permite repetir experimentos, aunque no reproduce toda la complejidad de un ecosistema real.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:34.000Z",
-  "updatedAt": "2026-11-13T05:53:34.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Para investigar cómo afectan distintas variables a la estabilidad de un ecosistema en condiciones controladas.",
+      "text": "Para estudiar un ecosistema en condiciones controladas.",
       "correct": true
     },
     {

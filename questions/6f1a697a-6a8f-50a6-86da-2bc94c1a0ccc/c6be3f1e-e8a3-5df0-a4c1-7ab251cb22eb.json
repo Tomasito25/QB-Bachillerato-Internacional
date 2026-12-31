@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "c6be3f1e-e8a3-5df0-a4c1-7ab251cb22eb",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué fuente aporta pruebas fiables de que existe una crisis de biodiversidad?",
   "explanation": "Los informes del IPBES reúnen y revisan datos de seguimiento a largo plazo, incluidos los de ciencia ciudadana.",
   "images": [],
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:26.000Z",
-  "updatedAt": "2026-11-13T05:55:26.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "Los informes de evaluación del IPBES, basados en datos de seguimiento de muchos científicos.",
+      "text": "Los informes del IPBES, basados en datos de seguimiento.",
       "correct": true
     },
     {

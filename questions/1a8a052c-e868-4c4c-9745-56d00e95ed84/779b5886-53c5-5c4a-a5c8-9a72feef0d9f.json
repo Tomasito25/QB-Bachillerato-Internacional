@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "779b5886-53c5-5c4a-a5c8-9a72feef0d9f",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué una aleación suele ser más dura que el metal puro?",
-  "explanation": "Por eso el acero es más duro que el hierro puro y el bronce, más que el cobre.",
+  "explanation": "Respuesta completa: Los átomos de distinto tamaño alteran la regularidad de la red y dificultan que las capas se deslicen.\n\nPor eso el acero es más duro que el hierro puro y el bronce, más que el cobre.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:01.000Z",
-  "updatedAt": "2026-11-13T05:51:01.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,12 +36,12 @@
     },
     {
       "id": "c",
-      "text": "Los átomos de distinto tamaño alteran la regularidad de la red y dificultan que las capas se deslicen.",
+      "text": "Los átomos de distinto tamaño dificultan el deslizamiento.",
       "correct": true
     },
     {
       "id": "d",
-      "text": "Porque forma enlaces iónicos entre sus átomos.",
+      "text": "Porque se forman enlaces iónicos entre los átomos de los metales.",
       "correct": false
     }
   ],

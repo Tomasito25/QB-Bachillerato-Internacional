@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "83fd5cee-e12c-58f9-bd91-dcb97a3b00c2",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué hace una pila de combustible de hidrógeno?",
-  "explanation": "El único producto es agua; si el hidrógeno se obtiene con electricidad renovable, el proceso no emite CO₂.",
+  "explanation": "Respuesta completa: Convierte directamente la energía química de la reacción entre hidrógeno y oxígeno en energía eléctrica.\n\nEl único producto es agua; si el hidrógeno se obtiene con electricidad renovable, el proceso no emite CO₂.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -19,13 +19,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:01.000Z",
-  "updatedAt": "2026-11-13T05:51:01.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Convierte directamente la energía química de la reacción entre hidrógeno y oxígeno en energía eléctrica.",
+      "text": "Convierte energía química en energía eléctrica.",
       "correct": true
     },
     {

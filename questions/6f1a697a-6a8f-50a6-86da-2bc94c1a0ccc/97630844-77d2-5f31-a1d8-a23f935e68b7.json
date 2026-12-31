@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "97630844-77d2-5f31-a1d8-a23f935e68b7",
-  "rev": 1,
+  "rev": 2,
   "statement": "En muchas poblaciones de depredadores y presas, los máximos de los depredadores llegan algo después de los de las presas. ¿Por qué?",
-  "explanation": "Más presas permiten criar más depredadores; luego, con muchos depredadores, las presas disminuyen, y después los depredadores. Es un control de arriba abajo.",
+  "explanation": "Respuesta completa: Porque los depredadores aumentan cuando abundan las presas, y su reproducción tarda en reflejarse en la población.\n\nMás presas permiten criar más depredadores; luego, con muchos depredadores, las presas disminuyen, y después los depredadores. Es un control de arriba abajo.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:57.000Z",
-  "updatedAt": "2026-11-13T05:53:57.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "b",
-      "text": "Porque los depredadores aumentan cuando abundan las presas, y su reproducción tarda en reflejarse en la población.",
+      "text": "Porque su reproducción tarda en reflejar la abundancia de presas.",
       "correct": true
     },
     {

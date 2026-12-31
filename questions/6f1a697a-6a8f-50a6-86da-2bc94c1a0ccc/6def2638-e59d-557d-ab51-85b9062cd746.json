@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "6def2638-e59d-557d-ab51-85b9062cd746",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué una neurona consume ATP aunque no esté transmitiendo impulsos?",
   "explanation": "Los iones se escapan poco a poco a favor de su gradiente; la bomba los devuelve constantemente con transporte activo.",
   "images": [],
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:34.000Z",
-  "updatedAt": "2026-11-13T05:53:34.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "b",
-      "text": "Porque la bomba de sodio-potasio trabaja de forma continua para mantener los gradientes de iones.",
+      "text": "Porque la bomba de sodio-potasio trabaja de forma continua.",
       "correct": true
     },
     {

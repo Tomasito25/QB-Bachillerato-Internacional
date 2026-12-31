@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "91f22f92-73e6-5413-8dc3-088cf38b2d3a",
-  "rev": 1,
+  "rev": 2,
   "statement": "Al levantarse bruscamente, la presión arterial baja un momento y el corazón late más deprisa. ¿Qué detecta el cambio?",
-  "explanation": "Los barorreceptores de la aorta y las carótidas detectan la presión. El centro cardiovascular del bulbo ajusta la frecuencia cardíaca por retroalimentación negativa.",
+  "explanation": "Respuesta completa: Los barorreceptores de las arterias, que informan al bulbo raquídeo.\n\nLos barorreceptores de la aorta y las carótidas detectan la presión. El centro cardiovascular del bulbo ajusta la frecuencia cardíaca por retroalimentación negativa.",
   "images": [],
   "difficulty": 3,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:50.000Z",
-  "updatedAt": "2026-11-13T05:53:50.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Los barorreceptores de las arterias, que informan al bulbo raquídeo.",
+      "text": "Los barorreceptores de las arterias.",
       "correct": true
     },
     {

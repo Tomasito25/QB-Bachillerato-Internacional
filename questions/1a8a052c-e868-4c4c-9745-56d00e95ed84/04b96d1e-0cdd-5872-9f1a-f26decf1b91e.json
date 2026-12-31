@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "04b96d1e-0cdd-5872-9f1a-f26decf1b91e",
-  "rev": 1,
+  "rev": 2,
   "statement": "Se midió el volumen de una muestra de aire atrapada en un tubo capilar, a presión constante, a cuatro temperaturas. La línea discontinua es la recta de ajuste prolongada.\n\n![Volumen de una muestra de aire a presión constante frente a la temperatura](qbimg:b2317e871cc83253098b5eb3b526a4d53568d7c0aa1af2edd370120f20e75914)",
   "images": [
     {
@@ -30,7 +30,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:35.000Z",
-  "updatedAt": "2026-11-13T05:50:35.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "open",
   "modelAnswer": "",
@@ -40,7 +40,7 @@
     {
       "id": "a",
       "statement": "Estima, a partir de la gráfica, la temperatura a la que el volumen del gas sería cero.",
-      "modelAnswer": "Unos $−270 °C$ (se aceptan valores entre $−260$ y $−280 °C$). (1)",
+      "modelAnswer": "Unos $-270\\,°\\text{C}$ (se aceptan valores entre $−260$ y $-280\\,°\\text{C}$). (1)",
       "marks": 1
     },
     {

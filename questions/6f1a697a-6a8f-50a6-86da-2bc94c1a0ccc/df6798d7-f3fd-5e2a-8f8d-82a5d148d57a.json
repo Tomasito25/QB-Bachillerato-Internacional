@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "df6798d7-f3fd-5e2a-8f8d-82a5d148d57a",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué afirmación sobre el ADN y el ARN es correcta?",
-  "explanation": "Las tres diferencias básicas son el azúcar (desoxirribosa o ribosa), el número de cadenas (dos o una) y una base (timina o uracilo).",
+  "explanation": "Respuesta completa: El ADN contiene desoxirribosa y suele tener dos cadenas; el ARN contiene ribosa y suele tener una.\n\nLas tres diferencias básicas son el azúcar (desoxirribosa o ribosa), el número de cadenas (dos o una) y una base (timina o uracilo).",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -21,7 +21,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:45.000Z",
-  "updatedAt": "2026-11-13T05:55:45.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -32,7 +32,7 @@
     },
     {
       "id": "b",
-      "text": "El ADN contiene desoxirribosa y suele tener dos cadenas; el ARN contiene ribosa y suele tener una.",
+      "text": "El ARN contiene ribosa y suele tener una sola cadena.",
       "correct": true
     },
     {

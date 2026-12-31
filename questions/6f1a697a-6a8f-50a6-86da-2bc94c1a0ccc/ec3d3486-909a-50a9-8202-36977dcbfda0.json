@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "ec3d3486-909a-50a9-8202-36977dcbfda0",
-  "rev": 1,
+  "rev": 2,
   "statement": "Tras años de uso de un insecticida, la mayoría de los mosquitos de una zona son resistentes. ¿Qué explicación es correcta?",
-  "explanation": "El insecticida no crea la resistencia: selecciona a los individuos que ya la tenían.",
+  "explanation": "Respuesta completa: Algunos mosquitos ya eran resistentes por mutación; sobrevivieron, se reprodujeron y sus alelos se hicieron frecuentes.\n\nEl insecticida no crea la resistencia: selecciona a los individuos que ya la tenían.",
   "images": [],
   "difficulty": 3,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:53.000Z",
-  "updatedAt": "2026-11-13T05:55:53.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Algunos mosquitos ya eran resistentes por mutación; sobrevivieron, se reprodujeron y sus alelos se hicieron frecuentes.",
+      "text": "Los que ya eran resistentes sobrevivieron y se reprodujeron más.",
       "correct": true
     },
     {

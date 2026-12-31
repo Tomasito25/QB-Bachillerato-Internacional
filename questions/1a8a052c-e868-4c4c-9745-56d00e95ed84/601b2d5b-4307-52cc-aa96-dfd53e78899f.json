@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "601b2d5b-4307-52cc-aa96-dfd53e78899f",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué muchos plásticos persisten tanto tiempo en el medio ambiente?",
-  "explanation": "Por eso se fragmentan en microplásticos en lugar de descomponerse. El reciclaje y los plásticos biodegradables intentan reducir el problema.",
+  "explanation": "Respuesta completa: Sus largas cadenas con enlaces C–C fuertes y no polares apenas son atacadas por los microorganismos.\n\nPor eso se fragmentan en microplásticos en lugar de descomponerse. El reciclaje y los plásticos biodegradables intentan reducir el problema.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:01.000Z",
-  "updatedAt": "2026-11-13T05:51:01.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,12 +36,12 @@
     },
     {
       "id": "c",
-      "text": "Porque son compuestos iónicos muy estables.",
+      "text": "Porque son compuestos iónicos muy estables en el suelo.",
       "correct": false
     },
     {
       "id": "d",
-      "text": "Sus largas cadenas con enlaces C–C fuertes y no polares apenas son atacadas por los microorganismos.",
+      "text": "Los microorganismos apenas atacan sus enlaces C–C.",
       "correct": true
     }
   ],

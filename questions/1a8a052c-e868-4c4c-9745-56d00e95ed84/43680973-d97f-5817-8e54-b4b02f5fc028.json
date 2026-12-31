@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "43680973-d97f-5817-8e54-b4b02f5fc028",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿En qué unidades se expresa normalmente la variación de entalpía de una reacción?",
   "explanation": "Se refiere a la cantidad de reacción que indica la ecuación ajustada.",
   "images": [],
@@ -20,28 +20,28 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:53.000Z",
-  "updatedAt": "2026-11-13T05:50:53.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "$J g-1 K-1$",
+      "text": "$\\text{J g}^{-1}\\,\\text{K}^{-1}$",
       "correct": false
     },
     {
       "id": "b",
-      "text": "$mol dm-3$",
+      "text": "$\\text{mol dm}^{-3}$",
       "correct": false
     },
     {
       "id": "c",
-      "text": "$kJ mol-1$",
+      "text": "$\\text{kJ mol}^{-1}$",
       "correct": true
     },
     {
       "id": "d",
-      "text": "$kJ K-1$",
+      "text": "$\\text{kJ K}^{-1}$",
       "correct": false
     }
   ],

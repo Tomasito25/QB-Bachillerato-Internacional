@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "6d3b90aa-76b3-5e00-86fb-bda4d6fa8c24",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es un potencial postsináptico excitador?",
-  "explanation": "Al unirse el neurotransmisor, se abren canales de la membrana postsináptica y entran cationes, como el Na⁺. Si la despolarización llega al umbral, se inicia un potencial de acción.",
+  "explanation": "Respuesta completa: Una despolarización de la membrana postsináptica causada por la unión del neurotransmisor a sus receptores.\n\nAl unirse el neurotransmisor, se abren canales de la membrana postsináptica y entran cationes, como el Na⁺. Si la despolarización llega al umbral, se inicia un potencial de acción.",
   "images": [],
   "difficulty": 3,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:34.000Z",
-  "updatedAt": "2026-11-13T05:53:34.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -35,7 +35,7 @@
     },
     {
       "id": "c",
-      "text": "Una despolarización de la membrana postsináptica causada por la unión del neurotransmisor a sus receptores.",
+      "text": "Una despolarización de la membrana postsináptica.",
       "correct": true
     },
     {

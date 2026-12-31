@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "4b4fe100-1b93-5f87-909c-3d2bb98c0c27",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Cómo se obtiene industrialmente etanol a partir de eteno?",
-  "explanation": "C₂H₄(g) + H₂O(g) ⇌ C₂H₅OH(g). Es una adición: la economía atómica es del 100 %.",
+  "explanation": "Respuesta completa: Por adición de vapor de agua al doble enlace, con un catalizador ácido (ácido fosfórico).\n\nC₂H₄(g) + H₂O(g) ⇌ C₂H₅OH(g). Es una adición: la economía atómica es del 100 %.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:53.000Z",
-  "updatedAt": "2026-11-13T05:50:53.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "b",
-      "text": "Por adición de vapor de agua al doble enlace, con un catalizador ácido (ácido fosfórico).",
+      "text": "Por adición de vapor de agua.",
       "correct": true
     },
     {

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "0260cca5-5744-5226-9dec-8f66cf106ab8",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué el carbono unido al halógeno en un halogenoalcano es atacado por los nucleófilos?",
-  "explanation": "El nucleófilo se siente atraído por el carbono con carga parcial positiva (δ+).",
+  "explanation": "Respuesta completa: Porque el halógeno, más electronegativo, deja al carbono con una carga parcial positiva.\n\nEl nucleófilo se siente atraído por el carbono con carga parcial positiva (δ+).",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:35.000Z",
-  "updatedAt": "2026-11-13T05:50:35.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -35,7 +35,7 @@
     },
     {
       "id": "c",
-      "text": "Porque el halógeno, más electronegativo, deja al carbono con una carga parcial positiva.",
+      "text": "Porque tiene una carga parcial positiva.",
       "correct": true
     },
     {

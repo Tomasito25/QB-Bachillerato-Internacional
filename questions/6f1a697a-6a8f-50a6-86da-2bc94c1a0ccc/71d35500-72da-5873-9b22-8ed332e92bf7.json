@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "71d35500-72da-5873-9b22-8ed332e92bf7",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué efecto tienen los microplásticos en los ecosistemas marinos?",
-  "explanation": "Los macroplásticos causan además enredos y la ingestión de piezas grandes por tortugas, aves y mamíferos.",
+  "explanation": "Respuesta completa: Son ingeridos por animales filtradores y pequeños, y pueden transferir contaminantes a lo largo de las cadenas tróficas.\n\nLos macroplásticos causan además enredos y la ingestión de piezas grandes por tortugas, aves y mamíferos.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:34.000Z",
-  "updatedAt": "2026-11-13T05:53:34.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -35,7 +35,7 @@
     },
     {
       "id": "c",
-      "text": "Son ingeridos por animales filtradores y pequeños, y pueden transferir contaminantes a lo largo de las cadenas tróficas.",
+      "text": "Los ingieren animales y pasan por las cadenas tróficas.",
       "correct": true
     },
     {

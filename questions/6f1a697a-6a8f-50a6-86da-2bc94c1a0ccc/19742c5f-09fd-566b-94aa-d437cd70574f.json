@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "19742c5f-09fd-566b-94aa-d437cd70574f",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es una especie clave?",
-  "explanation": "Por ejemplo, la nutria marina controla a los erizos de mar; sin ella, los erizos destruyen los bosques de algas.",
+  "explanation": "Respuesta completa: Una especie cuyo efecto en la estructura y la estabilidad del ecosistema es desproporcionado respecto a su abundancia.\n\nPor ejemplo, la nutria marina controla a los erizos de mar; sin ella, los erizos destruyen los bosques de algas.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:55.000Z",
-  "updatedAt": "2026-11-13T05:51:55.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,12 +30,12 @@
     },
     {
       "id": "b",
-      "text": "Una especie cuyo efecto en la estructura y la estabilidad del ecosistema es desproporcionado respecto a su abundancia.",
+      "text": "La que influye en el ecosistema más de lo que indica su abundancia.",
       "correct": true
     },
     {
       "id": "c",
-      "text": "La especie más abundante de un ecosistema.",
+      "text": "La especie más abundante de un ecosistema y la que más biomasa aporta.",
       "correct": false
     },
     {

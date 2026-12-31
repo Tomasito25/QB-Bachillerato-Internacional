@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "fe1ee532-603d-5da5-81a1-2500097a6926",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es un polimorfismo de un solo nucleótido (SNP)?",
-  "explanation": "Los SNP surgen por sustituciones y son la forma más común de variación entre individuos.",
+  "explanation": "Respuesta completa: Una posición del genoma en la que distintos individuos de una especie tienen bases diferentes.\n\nLos SNP surgen por sustituciones y son la forma más común de variación entre individuos.",
   "images": [],
   "difficulty": 3,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:53.000Z",
-  "updatedAt": "2026-11-13T05:55:53.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -35,7 +35,7 @@
     },
     {
       "id": "c",
-      "text": "Una posición del genoma en la que distintos individuos de una especie tienen bases diferentes.",
+      "text": "Una posición del genoma en la que varía una base.",
       "correct": true
     },
     {

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "04a1b4ab-4479-59a9-b919-9b9f9b2901cc",
-  "rev": 1,
+  "rev": 2,
   "statement": "S(s) + O₂(g) → SO₂(g), $\\Delta H = -297\\,\\text{kJ}$.\n\n2SO₂(g) + O₂(g) → 2SO₃(g), $\\Delta H = -196\\,\\text{kJ}$.\n\n¿Cuál es $\\Delta H$ de S(s) + 1½O₂(g) → SO₃(g)?",
   "explanation": "Primera ecuación más la mitad de la segunda: $-297 + \\dfrac{-196}{2} = -395\\,\\text{kJ}$.",
   "images": [],
@@ -20,28 +20,28 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:35.000Z",
-  "updatedAt": "2026-11-13T05:50:35.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "$−101 kJ$",
+      "text": "$-101\\,\\text{kJ}$",
       "correct": false
     },
     {
       "id": "b",
-      "text": "$−199 kJ$",
+      "text": "$-199\\,\\text{kJ}$",
       "correct": false
     },
     {
       "id": "c",
-      "text": "$−395 kJ$",
+      "text": "$-395\\,\\text{kJ}$",
       "correct": true
     },
     {
       "id": "d",
-      "text": "$−493 kJ$",
+      "text": "$-493\\,\\text{kJ}$",
       "correct": false
     }
   ],

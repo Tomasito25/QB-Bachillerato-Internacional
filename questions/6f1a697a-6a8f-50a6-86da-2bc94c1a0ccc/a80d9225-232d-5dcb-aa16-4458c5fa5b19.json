@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "a80d9225-232d-5dcb-aa16-4458c5fa5b19",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué las hojas se ven verdes?",
-  "explanation": "Vemos el color de la luz que no se absorbe. La clorofila absorbe poco en el verde.",
+  "explanation": "Respuesta completa: Porque la clorofila absorbe sobre todo la luz roja y azul, y refleja o transmite la verde.\n\nVemos el color de la luz que no se absorbe. La clorofila absorbe poco en el verde.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:54:17.000Z",
-  "updatedAt": "2026-11-13T05:54:17.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Porque la clorofila absorbe sobre todo la luz roja y azul, y refleja o transmite la verde.",
+      "text": "Porque la clorofila absorbe poco la luz verde.",
       "correct": true
     },
     {

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "46c1c0ab-6306-5387-931c-b926535495c4",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué diferencia principal hay entre la reproducción sexual y la asexual?",
-  "explanation": "La variación de la reproducción sexual procede de la meiosis y de la unión al azar de gametos de dos individuos.",
+  "explanation": "Respuesta completa: La sexual combina material genético de dos progenitores y produce descendencia variada; la asexual produce copias genéticas del progenitor.\n\nLa variación de la reproducción sexual procede de la meiosis y de la unión al azar de gametos de dos individuos.",
   "images": [],
   "difficulty": 1,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:41.000Z",
-  "updatedAt": "2026-11-13T05:52:41.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "La asexual produce siempre más variación genética.",
+      "text": "La asexual produce siempre más variación genética que la sexual.",
       "correct": false
     },
     {
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "La sexual combina material genético de dos progenitores y produce descendencia variada; la asexual produce copias genéticas del progenitor.",
+      "text": "La sexual mezcla material genético de dos progenitores.",
       "correct": true
     }
   ],

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "9c78ffc2-f09e-5dd7-8f78-4e0b61dcd859",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué genera el potencial de reposo de una neurona, de unos −70 mV?",
-  "explanation": "La bomba de sodio-potasio saca 3 Na⁺ por cada 2 K⁺ que mete, con gasto de ATP. Junto con la salida de algo de K⁺, deja el interior negativo respecto al exterior.",
+  "explanation": "Respuesta completa: El bombeo de iones sodio hacia fuera y de potasio hacia dentro, que crea gradientes de concentración a ambos lados de la membrana.\n\nLa bomba de sodio-potasio saca 3 Na⁺ por cada 2 K⁺ que mete, con gasto de ATP. Junto con la salida de algo de K⁺, deja el interior negativo respecto al exterior.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,13 +19,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:57.000Z",
-  "updatedAt": "2026-11-13T05:53:57.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "El bombeo de iones sodio hacia fuera y de potasio hacia dentro, que crea gradientes de concentración a ambos lados de la membrana.",
+      "text": "El bombeo de iones sodio hacia fuera y de potasio hacia dentro.",
       "correct": true
     },
     {
@@ -40,7 +40,7 @@
     },
     {
       "id": "d",
-      "text": "La mielina, que acumula cargas positivas en el interior.",
+      "text": "La mielina, que acumula cargas positivas en el interior del axón.",
       "correct": false
     }
   ],

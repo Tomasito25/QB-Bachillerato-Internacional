@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "e22aea7e-70d9-54a5-b8e0-6b03d20ea2c9",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es la energía de activación?",
-  "explanation": "En un perfil energético es la altura de la barrera entre los reactivos y la cima de la curva.",
+  "explanation": "Respuesta completa: La energía mínima que necesitan las partículas al chocar para que el choque dé lugar a reacción.\n\nEn un perfil energético es la altura de la barrera entre los reactivos y la cima de la curva.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -19,13 +19,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:38.000Z",
-  "updatedAt": "2026-11-13T05:51:38.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "La energía que se libera en la reacción.",
+      "text": "La energía que se libera en la reacción cuando se completa.",
       "correct": false
     },
     {
@@ -35,7 +35,7 @@
     },
     {
       "id": "c",
-      "text": "La energía mínima que necesitan las partículas al chocar para que el choque dé lugar a reacción.",
+      "text": "La mínima necesaria para que un choque dé reacción.",
       "correct": true
     },
     {

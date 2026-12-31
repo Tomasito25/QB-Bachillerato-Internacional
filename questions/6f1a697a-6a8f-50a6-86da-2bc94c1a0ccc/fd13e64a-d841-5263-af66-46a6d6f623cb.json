@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "fd13e64a-d841-5263-af66-46a6d6f623cb",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué controla el peristaltismo del tubo digestivo?",
-  "explanation": "El intestino tiene una red de neuronas propia que coordina las contracciones del músculo liso; el sistema nervioso central modula su actividad. La deglución, en cambio, empieza de forma voluntaria.",
+  "explanation": "Respuesta completa: El sistema nervioso entérico de la pared intestinal, con la influencia del sistema nervioso central.\n\nEl intestino tiene una red de neuronas propia que coordina las contracciones del músculo liso; el sistema nervioso central modula su actividad. La deglución, en cambio, empieza de forma voluntaria.",
   "images": [],
   "difficulty": 3,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:53.000Z",
-  "updatedAt": "2026-11-13T05:55:53.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "b",
-      "text": "El sistema nervioso entérico de la pared intestinal, con la influencia del sistema nervioso central.",
+      "text": "El sistema nervioso entérico de la pared intestinal.",
       "correct": true
     },
     {
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "Solo la voluntad consciente.",
+      "text": "Solo la voluntad consciente, a través de la corteza cerebral.",
       "correct": false
     }
   ],

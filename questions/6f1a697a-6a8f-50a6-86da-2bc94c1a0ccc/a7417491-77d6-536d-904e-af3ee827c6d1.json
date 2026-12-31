@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "a7417491-77d6-536d-904e-af3ee827c6d1",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué función tienen las cadenas de glúcidos de las glicoproteínas y glicolípidos de la cara externa de la membrana?",
-  "explanation": "Forman el glucocáliz, que permite a las células reconocerse (por ejemplo, el sistema inmunitario distingue lo propio de lo ajeno) y unirse entre sí.",
+  "explanation": "Respuesta completa: El reconocimiento celular y la adhesión entre células.\n\nForman el glucocáliz, que permite a las células reconocerse (por ejemplo, el sistema inmunitario distingue lo propio de lo ajeno) y unirse entre sí.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:54:17.000Z",
-  "updatedAt": "2026-11-13T05:54:17.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "b",
-      "text": "El reconocimiento celular y la adhesión entre células.",
+      "text": "El reconocimiento celular.",
       "correct": true
     },
     {

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "e69f1452-e9fa-5656-978e-c2ce6c1a8683",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué los compuestos iónicos tienen puntos de fusión altos?",
-  "explanation": "Por eso son poco volátiles: a temperatura ambiente son sólidos.",
+  "explanation": "Respuesta completa: Porque hay que vencer muchas atracciones electrostáticas fuertes entre los iones de la red.\n\nPor eso son poco volátiles: a temperatura ambiente son sólidos.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:38.000Z",
-  "updatedAt": "2026-11-13T05:51:38.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "b",
-      "text": "Porque hay que vencer muchas atracciones electrostáticas fuertes entre los iones de la red.",
+      "text": "Porque los iones se atraen con mucha fuerza.",
       "correct": true
     },
     {

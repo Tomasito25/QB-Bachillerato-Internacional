@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "918e5931-e257-5461-b283-ee340b3934c2",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué caracteriza a la difusión facilitada a través de canales iónicos?",
   "explanation": "Los canales son específicos para cada ion y pueden abrirse o cerrarse, pero el movimiento siempre va a favor del gradiente.",
   "images": [],
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:50.000Z",
-  "updatedAt": "2026-11-13T05:53:50.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "El ion pasa a favor de su gradiente por una proteína de canal, sin gasto de ATP.",
+      "text": "El ion pasa por una proteína a favor de su gradiente.",
       "correct": true
     },
     {
