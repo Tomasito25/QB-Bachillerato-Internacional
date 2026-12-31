@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "98d53844-8021-5c95-bb71-4a45a611ca76",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es un anaerobio facultativo?",
-  "explanation": "Las levaduras son un ejemplo. Los anaerobios obligados no toleran el oxígeno y los aerobios obligados lo necesitan siempre.",
+  "explanation": "Respuesta completa: Un organismo que respira aeróbicamente si hay oxígeno y anaeróbicamente si no lo hay.\n\nLas levaduras son un ejemplo. Los anaerobios obligados no toleran el oxígeno y los aerobios obligados lo necesitan siempre.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:57.000Z",
-  "updatedAt": "2026-11-13T05:53:57.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,12 +36,12 @@
     },
     {
       "id": "c",
-      "text": "Un organismo que solo puede vivir con oxígeno.",
+      "text": "Un organismo que solo puede vivir en presencia de oxígeno.",
       "correct": false
     },
     {
       "id": "d",
-      "text": "Un organismo que respira aeróbicamente si hay oxígeno y anaeróbicamente si no lo hay.",
+      "text": "Un organismo que puede vivir con o sin oxígeno.",
       "correct": true
     }
   ],

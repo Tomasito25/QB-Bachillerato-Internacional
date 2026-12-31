@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "41b418e4-0e81-5182-a6d3-a114ed6f851c",
-  "rev": 1,
+  "rev": 2,
   "statement": "Un ciclista circula en llano, sobre una bicicleta con un medidor de potencia. La fuerza de resistencia del aire es $F = kv^2$, donde $k$ es una constante. Las demás resistencias son despreciables. Se mide la potencia $P$ a varias rapideces constantes $v$.\n\n| $v$ / m s⁻¹ | 4,0 | 6,0 | 8,0 | 10 | 12 |\n|---|---|---|---|---|---|\n| $P$ / W | 19 | 66 | 152 | 303 | 515 |",
   "images": [],
   "difficulty": 4,
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-10T07:21:38.000Z",
-  "updatedAt": "2026-11-10T07:21:38.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "open",
   "modelAnswer": "",
@@ -48,7 +48,7 @@
     {
       "id": "d",
       "statement": "Determina las unidades de $k$ en unidades fundamentales del SI.",
-      "modelAnswer": "$k = \\dfrac{F}{v^2}$: $\\dfrac{\\text{kg m s}^{-2}}{\\text{m}^2\\,\\text{s}^{-2}}$. (1) Es decir, $kg m-1$. (1)",
+      "modelAnswer": "$k = \\dfrac{F}{v^2}$: $\\dfrac{\\text{kg m s}^{-2}}{\\text{m}^2\\,\\text{s}^{-2}}$. (1) Es decir, $\\text{kg m}^{-1}$. (1)",
       "marks": 2
     },
     {

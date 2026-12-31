@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "641a0d2e-4542-582b-a2c5-348d2f5fff10",
-  "rev": 1,
+  "rev": 2,
   "statement": "La molécula de bromo es apolar. ¿Cómo puede actuar como electrófilo frente a un alqueno?",
-  "explanation": "La molécula polarizada se rompe de forma heterolítica durante la adición.",
+  "explanation": "Respuesta completa: Al acercarse al doble enlace, la nube electrónica del C=C polariza la molécula y el átomo más cercano queda con carga parcial positiva.\n\nLa molécula polarizada se rompe de forma heterolítica durante la adición.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:01.000Z",
-  "updatedAt": "2026-11-13T05:51:01.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -31,12 +31,12 @@
     },
     {
       "id": "b",
-      "text": "Porque el bromo forma radicales en la oscuridad.",
+      "text": "Porque el bromo forma radicales en la oscuridad al chocar.",
       "correct": false
     },
     {
       "id": "c",
-      "text": "Al acercarse al doble enlace, la nube electrónica del C=C polariza la molécula y el átomo más cercano queda con carga parcial positiva.",
+      "text": "El doble enlace polariza la molécula al acercarse.",
       "correct": true
     },
     {

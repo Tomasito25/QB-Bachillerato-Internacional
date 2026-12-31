@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "12de9450-c7fe-5a75-8b2a-a6721ba7cd91",
-  "rev": 1,
+  "rev": 2,
   "statement": "La testosterona y el estradiol entran en las células diana sin necesidad de proteínas de transporte. ¿Por qué?",
   "explanation": "Al ser hidrófobos, se disuelven en el interior apolar de la bicapa y la atraviesan. Sus receptores están dentro de la célula.",
   "images": [],
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:55.000Z",
-  "updatedAt": "2026-11-13T05:51:55.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Son esteroides apolares que atraviesan la bicapa de fosfolípidos por difusión.",
+      "text": "Son esteroides apolares que atraviesan la bicapa.",
       "correct": true
     },
     {

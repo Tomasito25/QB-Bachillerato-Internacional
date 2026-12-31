@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "395177f1-c83e-5619-bf2f-90c09191fee3",
-  "rev": 1,
+  "rev": 2,
   "statement": "El calamar tiene axones gigantes de hasta 1 mm de diámetro. ¿Qué ventaja le dan?",
-  "explanation": "En axones sin mielina, la velocidad de conducción aumenta con el diámetro.",
+  "explanation": "Respuesta completa: Conducen los impulsos más deprisa, lo que permite reacciones de huida rápidas.\n\nEn axones sin mielina, la velocidad de conducción aumenta con el diámetro.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:14.000Z",
-  "updatedAt": "2026-11-13T05:52:14.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "Conducen los impulsos más deprisa, lo que permite reacciones de huida rápidas.",
+      "text": "Conducen los impulsos más deprisa.",
       "correct": true
     }
   ],

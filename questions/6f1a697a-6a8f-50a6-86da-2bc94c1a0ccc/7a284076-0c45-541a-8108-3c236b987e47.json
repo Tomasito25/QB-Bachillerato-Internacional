@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "7a284076-0c45-541a-8108-3c236b987e47",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué desencadena la eutrofización de un lago?",
-  "explanation": "Los nutrientes causan una proliferación de algas; al morir, su descomposición por bacterias consume el oxígeno del agua.",
+  "explanation": "Respuesta completa: Un exceso de nutrientes, como nitratos y fosfatos, procedentes por ejemplo de fertilizantes arrastrados por la lluvia.\n\nLos nutrientes causan una proliferación de algas; al morir, su descomposición por bacterias consume el oxígeno del agua.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,18 +19,18 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:42.000Z",
-  "updatedAt": "2026-11-13T05:53:42.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "La falta de luz en la superficie del agua.",
+      "text": "La falta de luz en la superficie del agua durante el invierno.",
       "correct": false
     },
     {
       "id": "b",
-      "text": "Un exceso de nutrientes, como nitratos y fosfatos, procedentes por ejemplo de fertilizantes arrastrados por la lluvia.",
+      "text": "Un exceso de nutrientes, como nitratos y fosfatos.",
       "correct": true
     },
     {

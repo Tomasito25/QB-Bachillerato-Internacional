@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "518c8396-43e8-5631-a1c5-ee56737417d4",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Cómo se produce una línea de un espectro de emisión?",
-  "explanation": "Como los niveles tienen energías fijas, solo se emiten fotones de ciertas energías: el espectro es de líneas.",
+  "explanation": "Respuesta completa: Un electrón excitado pasa a un nivel de menor energía y emite un fotón con la energía de la diferencia.\n\nComo los niveles tienen energías fijas, solo se emiten fotones de ciertas energías: el espectro es de líneas.",
   "images": [],
   "difficulty": 1,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:53.000Z",
-  "updatedAt": "2026-11-13T05:50:53.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -35,7 +35,7 @@
     },
     {
       "id": "c",
-      "text": "Un electrón excitado pasa a un nivel de menor energía y emite un fotón con la energía de la diferencia.",
+      "text": "Un electrón excitado baja de nivel y emite un fotón.",
       "correct": true
     },
     {

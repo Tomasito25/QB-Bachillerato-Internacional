@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "f66c54bc-b115-5836-aab7-97f56714ceca",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Cómo se especializan las células de un embrión, si todas tienen los mismos genes?",
-  "explanation": "Todas las células del organismo conservan el genoma completo; lo que cambia es qué genes se activan en cada una.",
+  "explanation": "Respuesta completa: Por diferenciación: cada tipo celular expresa un conjunto distinto de genes.\n\nTodas las células del organismo conservan el genoma completo; lo que cambia es qué genes se activan en cada una.",
   "images": [],
   "difficulty": 1,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:53.000Z",
-  "updatedAt": "2026-11-13T05:55:53.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -35,7 +35,7 @@
     },
     {
       "id": "c",
-      "text": "Por diferenciación: cada tipo celular expresa un conjunto distinto de genes.",
+      "text": "Cada tipo celular expresa genes distintos.",
       "correct": true
     },
     {

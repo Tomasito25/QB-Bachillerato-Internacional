@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "2d9ce132-8e05-5bae-8195-00553e679496",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué el carbono-12 y el carbono-14 tienen las mismas propiedades químicas?",
   "explanation": "Las propiedades químicas dependen de los electrones. Las físicas que dependen de la masa, como la densidad o la velocidad de difusión, sí cambian un poco.",
   "images": [],
@@ -20,18 +20,18 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:44.000Z",
-  "updatedAt": "2026-11-13T05:50:44.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Porque tienen el mismo número de electrones y la misma configuración electrónica.",
+      "text": "Porque tienen la misma configuración electrónica.",
       "correct": true
     },
     {
       "id": "b",
-      "text": "Porque tienen el mismo número de neutrones.",
+      "text": "Porque tienen el mismo número de neutrones en el núcleo.",
       "correct": false
     },
     {

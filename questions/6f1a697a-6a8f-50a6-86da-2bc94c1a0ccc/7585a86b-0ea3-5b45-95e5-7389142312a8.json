@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "7585a86b-0ea3-5b45-95e5-7389142312a8",
-  "rev": 1,
+  "rev": 2,
   "statement": "La secuencia de un gen es idéntica en un 98 % entre la especie P y la Q, y en un 85 % entre la P y la R. ¿Qué conclusión es más razonable?",
-  "explanation": "Cuanto más parecidas son las secuencias, menos tiempo ha pasado desde que los linajes se separaron.",
+  "explanation": "Respuesta completa: P y Q comparten un antepasado común más reciente que P y R.\n\nCuanto más parecidas son las secuencias, menos tiempo ha pasado desde que los linajes se separaron.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:34.000Z",
-  "updatedAt": "2026-11-13T05:53:34.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "P y Q comparten un antepasado común más reciente que P y R.",
+      "text": "P y Q son los más emparentados.",
       "correct": true
     },
     {

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "9fb69fc1-9561-53bc-b084-162564b69d98",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué el $\\Delta H$ calculado con entalpías medias de enlace no coincide exactamente con el experimental?",
-  "explanation": "Además, solo valen para sustancias gaseosas: no tienen en cuenta los cambios de estado.",
+  "explanation": "Respuesta completa: Porque son valores medios de muchos compuestos, y la energía real de un enlace depende de la molécula en que está.\n\nAdemás, solo valen para sustancias gaseosas: no tienen en cuenta los cambios de estado.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:31.000Z",
-  "updatedAt": "2026-11-13T05:51:31.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -40,7 +40,7 @@
     },
     {
       "id": "d",
-      "text": "Porque son valores medios de muchos compuestos, y la energía real de un enlace depende de la molécula en que está.",
+      "text": "Porque son valores medios de muchos compuestos.",
       "correct": true
     }
   ],

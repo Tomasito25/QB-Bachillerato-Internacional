@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "051d0e90-180d-58af-ae62-49766c9a5b50",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es la plasmólisis?",
-  "explanation": "Ocurre en disoluciones hipertónicas. Es lo que pasa cuando una planta se marchita por falta de agua o por exceso de sal.",
+  "explanation": "Respuesta completa: La separación de la membrana plasmática de la pared celular cuando una célula vegetal pierde agua.\n\nOcurre en disoluciones hipertónicas. Es lo que pasa cuando una planta se marchita por falta de agua o por exceso de sal.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:55.000Z",
-  "updatedAt": "2026-11-13T05:51:55.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,12 +30,12 @@
     },
     {
       "id": "b",
-      "text": "La separación de la membrana plasmática de la pared celular cuando una célula vegetal pierde agua.",
+      "text": "La separación de la membrana y la pared al perder agua.",
       "correct": true
     },
     {
       "id": "c",
-      "text": "La ruptura de la pared celular por exceso de agua.",
+      "text": "La ruptura de la pared celular por un exceso de agua en la vacuola.",
       "correct": false
     },
     {

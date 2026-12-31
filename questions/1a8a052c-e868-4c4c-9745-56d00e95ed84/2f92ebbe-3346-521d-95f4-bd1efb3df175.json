@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "2f92ebbe-3346-521d-95f4-bd1efb3df175",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué se usa el cobre en los cables eléctricos?",
-  "explanation": "Ambas propiedades se explican por el enlace metálico.",
+  "explanation": "Respuesta completa: Porque es muy buen conductor eléctrico y es dúctil, así que se puede estirar en hilos.\n\nAmbas propiedades se explican por el enlace metálico.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:44.000Z",
-  "updatedAt": "2026-11-13T05:50:44.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "Porque es muy buen conductor eléctrico y es dúctil, así que se puede estirar en hilos.",
+      "text": "Porque es dúctil y muy buen conductor.",
       "correct": true
     },
     {

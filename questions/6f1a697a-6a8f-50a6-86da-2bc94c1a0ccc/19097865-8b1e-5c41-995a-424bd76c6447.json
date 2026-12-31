@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "19097865-8b1e-5c41-995a-424bd76c6447",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué propiedad del carbono explica la enorme variedad de moléculas orgánicas?",
-  "explanation": "Con cuatro enlaces covalentes, el carbono forma cadenas lineales, ramificadas o en anillo, con enlaces simples o dobles.",
+  "explanation": "Respuesta completa: Puede formar cuatro enlaces covalentes, con otros carbonos y con otros elementos, en cadenas y anillos.\n\nCon cuatro enlaces covalentes, el carbono forma cadenas lineales, ramificadas o en anillo, con enlaces simples o dobles.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:55.000Z",
-  "updatedAt": "2026-11-13T05:51:55.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "Puede formar cuatro enlaces covalentes, con otros carbonos y con otros elementos, en cadenas y anillos.",
+      "text": "Puede formar cuatro enlaces covalentes.",
       "correct": true
     }
   ],

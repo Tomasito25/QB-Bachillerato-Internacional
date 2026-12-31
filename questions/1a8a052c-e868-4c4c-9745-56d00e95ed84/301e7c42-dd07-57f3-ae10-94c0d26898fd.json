@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "301e7c42-dd07-57f3-ae10-94c0d26898fd",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Cómo cambia la curva de Maxwell-Boltzmann al aumentar la temperatura?",
-  "explanation": "El área representa el número total de partículas, que no cambia.",
+  "explanation": "Respuesta completa: El máximo se desplaza a energías mayores y baja, y la curva se ensancha; el área total no cambia.\n\nEl área representa el número total de partículas, que no cambia.",
   "images": [],
   "difficulty": 3,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:44.000Z",
-  "updatedAt": "2026-11-13T05:50:44.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "El máximo se desplaza a energías mayores y baja, y la curva se ensancha; el área total no cambia.",
+      "text": "El máximo baja y se desplaza a energías mayores.",
       "correct": true
     },
     {

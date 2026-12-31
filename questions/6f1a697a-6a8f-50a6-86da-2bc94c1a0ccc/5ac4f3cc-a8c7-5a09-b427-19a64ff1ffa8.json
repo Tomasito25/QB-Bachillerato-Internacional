@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "5ac4f3cc-a8c7-5a09-b427-19a64ff1ffa8",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué diferencia hay entre la inmunidad innata y la adaptativa?",
   "explanation": "La respuesta adaptativa tarda más la primera vez, pero reconoce antígenos concretos y recuerda el patógeno.",
   "images": [],
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:57.000Z",
-  "updatedAt": "2026-11-13T05:52:57.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "La innata responde igual a cualquier patógeno; la adaptativa es específica y genera memoria.",
+      "text": "La adaptativa es específica y genera memoria; la innata, no.",
       "correct": true
     },
     {

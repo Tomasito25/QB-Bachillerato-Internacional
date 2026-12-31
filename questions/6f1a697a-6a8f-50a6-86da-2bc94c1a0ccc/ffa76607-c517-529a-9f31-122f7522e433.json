@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "ffa76607-c517-529a-9f31-122f7522e433",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué ocurre durante una inspiración en reposo?",
-  "explanation": "Al aumentar el volumen, la presión en los pulmones queda por debajo de la atmosférica y el aire entra.",
+  "explanation": "Respuesta completa: El diafragma y los intercostales externos se contraen, el volumen del tórax aumenta y la presión interior baja.\n\nAl aumentar el volumen, la presión en los pulmones queda por debajo de la atmosférica y el aire entra.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:53.000Z",
-  "updatedAt": "2026-11-13T05:55:53.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "b",
-      "text": "El diafragma y los intercostales externos se contraen, el volumen del tórax aumenta y la presión interior baja.",
+      "text": "El diafragma se contrae y aumenta el volumen del tórax.",
       "correct": true
     },
     {

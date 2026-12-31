@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "19e8a1fe-a660-5f71-bce2-c0587ec3adac",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué papel tienen el hipotálamo y la hipófisis en el sistema endocrino?",
-  "explanation": "Esta conexión une el sistema nervioso con el endocrino.",
+  "explanation": "Respuesta completa: El hipotálamo recibe información y controla la hipófisis, que secreta hormonas que regulan otras glándulas.\n\nEsta conexión une el sistema nervioso con el endocrino.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:01.000Z",
-  "updatedAt": "2026-11-13T05:52:01.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Son glándulas independientes que no se comunican entre sí.",
+      "text": "Son dos glándulas independientes que no se comunican entre sí.",
       "correct": false
     },
     {
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "El hipotálamo recibe información y controla la hipófisis, que secreta hormonas que regulan otras glándulas.",
+      "text": "El hipotálamo controla la hipófisis, que regula otras glándulas.",
       "correct": true
     },
     {

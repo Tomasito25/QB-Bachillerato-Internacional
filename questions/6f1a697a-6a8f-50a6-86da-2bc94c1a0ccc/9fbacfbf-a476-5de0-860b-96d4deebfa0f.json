@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "9fbacfbf-a476-5de0-860b-96d4deebfa0f",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué hace la insulina?",
-  "explanation": "La secretan las células beta de los islotes del páncreas cuando la glucosa en sangre está alta.",
+  "explanation": "Respuesta completa: Estimula a las células del hígado y de los músculos a absorber glucosa y almacenarla como glucógeno.\n\nLa secretan las células beta de los islotes del páncreas cuando la glucosa en sangre está alta.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:57.000Z",
-  "updatedAt": "2026-11-13T05:53:57.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "b",
-      "text": "Estimula a las células del hígado y de los músculos a absorber glucosa y almacenarla como glucógeno.",
+      "text": "Estimula la absorción de glucosa por las células.",
       "correct": true
     },
     {

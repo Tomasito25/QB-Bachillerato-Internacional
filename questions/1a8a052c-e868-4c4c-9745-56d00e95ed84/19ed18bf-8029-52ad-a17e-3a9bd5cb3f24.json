@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "19ed18bf-8029-52ad-a17e-3a9bd5cb3f24",
-  "rev": 1,
+  "rev": 2,
   "statement": "El hidrógeno puede obtenerse por reformado del metano con vapor o por electrólisis del agua:\n\nRuta A: CH₄ + 2H₂O → CO₂ + 4H₂\n\nRuta B: 2H₂O → 2H₂ + O₂",
   "images": [],
   "difficulty": 3,
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:44.000Z",
-  "updatedAt": "2026-11-13T05:50:44.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "open",
   "modelAnswer": "",
@@ -34,7 +34,7 @@
     },
     {
       "id": "b",
-      "statement": "Explica por qué la ruta B podría considerarse más $verde$ aunque su economía atómica sea menor.",
+      "statement": "Explica por qué la ruta B podría considerarse más *verde* aunque su economía atómica sea menor.",
       "modelAnswer": "Su subproducto es oxígeno, inofensivo, mientras que la ruta A produce CO₂. (1) Si la electricidad procede de fuentes renovables, no hay emisiones de gases de efecto invernadero. (1)",
       "marks": 2
     }

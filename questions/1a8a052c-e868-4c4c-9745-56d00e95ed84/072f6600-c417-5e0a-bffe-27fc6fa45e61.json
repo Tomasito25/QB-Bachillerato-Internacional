@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "072f6600-c417-5e0a-bffe-27fc6fa45e61",
-  "rev": 1,
+  "rev": 2,
   "statement": "En una curva de Maxwell-Boltzmann, ¿cómo se representa el efecto de un catalizador?",
-  "explanation": "El catalizador no cambia las energías de las partículas, sino la energía que necesitan.",
+  "explanation": "Respuesta completa: Con una energía de activación menor, situada más a la izquierda; la curva no cambia.\n\nEl catalizador no cambia las energías de las partículas, sino la energía que necesitan.",
   "images": [],
   "difficulty": 3,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:35.000Z",
-  "updatedAt": "2026-11-13T05:50:35.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "Con una energía de activación menor, situada más a la izquierda; la curva no cambia.",
+      "text": "Con una energía de activación más a la izquierda.",
       "correct": true
     }
   ],

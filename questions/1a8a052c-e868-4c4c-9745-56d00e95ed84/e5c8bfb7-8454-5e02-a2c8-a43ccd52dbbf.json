@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "e5c8bfb7-8454-5e02-a2c8-a43ccd52dbbf",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Cómo se define la velocidad de una reacción?",
-  "explanation": "Se expresa, por ejemplo, en $\\text{mol dm}^{-3}\\,\\text{s}^{-1}$.",
+  "explanation": "Respuesta completa: Como la variación de la concentración de un reactivo o de un producto por unidad de tiempo.\n\nSe expresa, por ejemplo, en $\\text{mol dm}^{-3}\\,\\text{s}^{-1}$.",
   "images": [],
   "difficulty": 1,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:38.000Z",
-  "updatedAt": "2026-11-13T05:51:38.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "b",
-      "text": "Como el tiempo total que tarda la reacción.",
+      "text": "Como el tiempo total que tarda la reacción en acabar.",
       "correct": false
     },
     {
@@ -40,7 +40,7 @@
     },
     {
       "id": "d",
-      "text": "Como la variación de la concentración de un reactivo o de un producto por unidad de tiempo.",
+      "text": "Como el cambio de concentración por segundo.",
       "correct": true
     }
   ],

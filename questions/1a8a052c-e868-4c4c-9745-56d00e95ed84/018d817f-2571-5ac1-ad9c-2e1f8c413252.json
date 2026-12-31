@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "018d817f-2571-5ac1-ad9c-2e1f8c413252",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué los metales son maleables y dúctiles?",
-  "explanation": "En un cristal iónico, en cambio, el deslizamiento enfrenta iones de igual carga y el cristal se rompe.",
+  "explanation": "Respuesta completa: Las capas de cationes pueden deslizarse unas sobre otras sin que se rompa el enlace, porque los electrones deslocalizados las siguen uniendo.\n\nEn un cristal iónico, en cambio, el deslizamiento enfrenta iones de igual carga y el cristal se rompe.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -19,18 +19,18 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:35.000Z",
-  "updatedAt": "2026-11-13T05:50:35.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Las capas de cationes pueden deslizarse unas sobre otras sin que se rompa el enlace, porque los electrones deslocalizados las siguen uniendo.",
+      "text": "Porque sus capas se deslizan sin que se rompa el enlace.",
       "correct": true
     },
     {
       "id": "b",
-      "text": "Porque sus iones se repelen al deslizarse.",
+      "text": "Porque sus iones se repelen y se separan al deslizarse las capas.",
       "correct": false
     },
     {

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "a23da345-191a-5b42-94c7-1e8518400595",
-  "rev": 1,
+  "rev": 2,
   "statement": "El ser humano tiene 46 cromosomas y el chimpancé, 48. ¿Qué explicación es la más aceptada?",
-  "explanation": "El cromosoma 2 humano conserva restos de dos centrómeros y de telómeros en su interior, señal de que procede de la fusión de dos cromosomas.",
+  "explanation": "Respuesta completa: Dos cromosomas de un antepasado común se fusionaron en el linaje humano y formaron el cromosoma 2.\n\nEl cromosoma 2 humano conserva restos de dos centrómeros y de telómeros en su interior, señal de que procede de la fusión de dos cromosomas.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:57.000Z",
-  "updatedAt": "2026-11-13T05:53:57.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -35,7 +35,7 @@
     },
     {
       "id": "c",
-      "text": "Dos cromosomas de un antepasado común se fusionaron en el linaje humano y formaron el cromosoma 2.",
+      "text": "Dos cromosomas se fusionaron en el linaje humano.",
       "correct": true
     },
     {

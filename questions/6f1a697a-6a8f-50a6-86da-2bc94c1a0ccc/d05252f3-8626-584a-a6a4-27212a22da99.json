@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "d05252f3-8626-584a-a6a4-27212a22da99",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es una población?",
-  "explanation": "Una comunidad reúne todas las poblaciones de una zona; con el medio abiótico forma un ecosistema.",
+  "explanation": "Respuesta completa: Un grupo de organismos de la misma especie que viven en la misma zona al mismo tiempo.\n\nUna comunidad reúne todas las poblaciones de una zona; con el medio abiótico forma un ecosistema.",
   "images": [],
   "difficulty": 1,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:35.000Z",
-  "updatedAt": "2026-11-13T05:55:35.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -31,12 +31,12 @@
     },
     {
       "id": "b",
-      "text": "Todos los individuos de una especie en el mundo.",
+      "text": "Todos los individuos de una especie que hay en el mundo.",
       "correct": false
     },
     {
       "id": "c",
-      "text": "Un grupo de organismos de la misma especie que viven en la misma zona al mismo tiempo.",
+      "text": "Los individuos de una especie en una misma zona.",
       "correct": true
     },
     {

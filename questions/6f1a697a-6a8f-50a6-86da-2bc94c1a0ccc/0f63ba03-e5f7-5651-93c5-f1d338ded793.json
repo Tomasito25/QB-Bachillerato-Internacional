@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "0f63ba03-e5f7-5651-93c5-f1d338ded793",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué mantiene un gradiente de concentración de oxígeno elevado entre el aire de los alvéolos y la sangre?",
-  "explanation": "Si el aire no se renovara o la sangre no circulara, las concentraciones se igualarían y la difusión se detendría.",
+  "explanation": "Respuesta completa: La ventilación renueva el aire alveolar y el flujo de sangre se lleva continuamente el oxígeno absorbido.\n\nSi el aire no se renovara o la sangre no circulara, las concentraciones se igualarían y la difusión se detendría.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:55.000Z",
-  "updatedAt": "2026-11-13T05:51:55.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "La ventilación renueva el aire alveolar y el flujo de sangre se lleva continuamente el oxígeno absorbido.",
+      "text": "La ventilación y el flujo continuo de sangre.",
       "correct": true
     }
   ],

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "dafa36a5-3be9-5304-a7c0-5b8ade9c9dea",
-  "rev": 1,
+  "rev": 2,
   "statement": "Los machos de pavo real tienen colas enormes y vistosas que les hacen más visibles a los depredadores. ¿Qué explica la evolución de este rasgo?",
-  "explanation": "El éxito reproductivo puede compensar el riesgo de ser más visible.",
+  "explanation": "Respuesta completa: La selección sexual: las hembras prefieren aparearse con machos de cola más vistosa.\n\nEl éxito reproductivo puede compensar el riesgo de ser más visible.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,13 +19,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:45.000Z",
-  "updatedAt": "2026-11-13T05:55:45.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "La selección sexual: las hembras prefieren aparearse con machos de cola más vistosa.",
+      "text": "La preferencia de las hembras al aparearse.",
       "correct": true
     },
     {

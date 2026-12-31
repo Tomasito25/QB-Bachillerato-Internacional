@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "2d3a9f1d-b589-5bf4-8fc8-0f0431e2ede3",
-  "rev": 1,
+  "rev": 2,
   "statement": "En el experimento de Rutherford, casi todas las partículas alfa atravesaron la lámina de oro, pero unas pocas rebotaron. ¿Qué conclusión se obtuvo?",
-  "explanation": "Si la carga positiva estuviera repartida, como en el modelo de Thomson, ninguna partícula habría rebotado.",
+  "explanation": "Respuesta completa: El átomo es casi todo espacio vacío, con un núcleo muy pequeño, denso y con carga positiva.\n\nSi la carga positiva estuviera repartida, como en el modelo de Thomson, ninguna partícula habría rebotado.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:44.000Z",
-  "updatedAt": "2026-11-13T05:50:44.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "El átomo es casi todo espacio vacío, con un núcleo muy pequeño, denso y con carga positiva.",
+      "text": "El átomo tiene un núcleo pequeño, denso y positivo.",
       "correct": true
     }
   ],

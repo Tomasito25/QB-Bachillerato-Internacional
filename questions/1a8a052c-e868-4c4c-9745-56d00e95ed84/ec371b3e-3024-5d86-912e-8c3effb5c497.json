@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "ec371b3e-3024-5d86-912e-8c3effb5c497",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué un solo radical cloro procedente de un CFC puede destruir muchas moléculas de ozono?",
-  "explanation": "Cl• + O₃ → ClO• + O₂ y ClO• + O → Cl• + O₂: el radical cloro se recupera al final.",
+  "explanation": "Respuesta completa: Porque se regenera en el ciclo de reacciones y vuelve a reaccionar: actúa como en una reacción en cadena.\n\nCl• + O₃ → ClO• + O₂ y ClO• + O → Cl• + O₂: el radical cloro se recupera al final.",
   "images": [],
   "difficulty": 3,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:47.000Z",
-  "updatedAt": "2026-11-13T05:51:47.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Porque se regenera en el ciclo de reacciones y vuelve a reaccionar: actúa como en una reacción en cadena.",
+      "text": "Porque se regenera en el ciclo de reacciones.",
       "correct": true
     },
     {
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "Porque reacciona con el nitrógeno del aire.",
+      "text": "Porque reacciona también con el nitrógeno del aire.",
       "correct": false
     },
     {

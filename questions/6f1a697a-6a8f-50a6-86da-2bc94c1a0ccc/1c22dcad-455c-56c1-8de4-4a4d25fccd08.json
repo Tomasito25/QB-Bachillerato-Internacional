@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "1c22dcad-455c-56c1-8de4-4a4d25fccd08",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué describe la curva de crecimiento en forma de S (logística)?",
-  "explanation": "Cuando la población crece, aumentan la competencia por los recursos y otros factores limitantes, que frenan el crecimiento.",
+  "explanation": "Respuesta completa: Un crecimiento lento al principio, luego rápido, y después cada vez más lento hasta estabilizarse cerca de la capacidad de carga.\n\nCuando la población crece, aumentan la competencia por los recursos y otros factores limitantes, que frenan el crecimiento.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:06.000Z",
-  "updatedAt": "2026-11-13T05:52:06.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "b",
-      "text": "Un crecimiento constante e indefinido.",
+      "text": "Un crecimiento constante e indefinido, sin ningún límite.",
       "correct": false
     },
     {
@@ -40,7 +40,7 @@
     },
     {
       "id": "d",
-      "text": "Un crecimiento lento al principio, luego rápido, y después cada vez más lento hasta estabilizarse cerca de la capacidad de carga.",
+      "text": "Un crecimiento que se frena hasta estabilizarse.",
       "correct": true
     }
   ],

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "84c11bcf-fab7-5048-a73e-05f1de050592",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Cuál es el orden de los elementos en el arco reflejo de retirada de la mano ante un pinchazo?",
   "explanation": "La respuesta se produce en la médula espinal antes de que el encéfalo perciba el dolor; por eso es tan rápida.",
   "images": [],
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:42.000Z",
-  "updatedAt": "2026-11-13T05:53:42.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "b",
-      "text": "Receptor del dolor, neurona sensitiva, interneurona de la médula, neurona motora, músculo.",
+      "text": "Receptor, neurona sensitiva, interneurona, neurona motora, músculo.",
       "correct": true
     },
     {

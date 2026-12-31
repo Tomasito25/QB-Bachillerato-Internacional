@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "64cb8715-2ae0-5e17-a979-db9dfe94f31f",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es el fenotipo de un organismo?",
-  "explanation": "El genotipo es la combinación de alelos; el fenotipo, lo que se manifiesta.",
+  "explanation": "Respuesta completa: El conjunto de sus rasgos observables, que resultan del genotipo y de la influencia del ambiente.\n\nEl genotipo es la combinación de alelos; el fenotipo, lo que se manifiesta.",
   "images": [],
   "difficulty": 1,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:17.000Z",
-  "updatedAt": "2026-11-13T05:53:17.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "El conjunto de sus rasgos observables, que resultan del genotipo y de la influencia del ambiente.",
+      "text": "El conjunto de sus rasgos observables.",
       "correct": true
     },
     {

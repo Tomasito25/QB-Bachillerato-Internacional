@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "a329bf94-e24f-5c13-8bdf-0a0d6b07b443",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Para qué sirve el puente salino de una pila voltaica?",
-  "explanation": "Sin puente salino, las disoluciones se cargarían y la corriente se detendría.",
+  "explanation": "Respuesta completa: Para cerrar el circuito permitiendo el paso de iones y mantener la neutralidad eléctrica de las semiceldas.\n\nSin puente salino, las disoluciones se cargarían y la corriente se detendría.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -19,13 +19,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:31.000Z",
-  "updatedAt": "2026-11-13T05:51:31.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Para cerrar el circuito permitiendo el paso de iones y mantener la neutralidad eléctrica de las semiceldas.",
+      "text": "Para dejar pasar iones y cerrar el circuito.",
       "correct": true
     },
     {

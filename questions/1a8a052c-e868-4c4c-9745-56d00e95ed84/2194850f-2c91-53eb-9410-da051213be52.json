@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "2194850f-2c91-53eb-9410-da051213be52",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué aumenta el radio atómico al bajar en un grupo?",
-  "explanation": "Cada periodo añade un nivel, y los electrones internos apantallan el núcleo.",
+  "explanation": "Respuesta completa: Porque los electrones de valencia ocupan niveles de energía cada vez más alejados del núcleo.\n\nCada periodo añade un nivel, y los electrones internos apantallan el núcleo.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:44.000Z",
-  "updatedAt": "2026-11-13T05:50:44.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "Porque los electrones de valencia ocupan niveles de energía cada vez más alejados del núcleo.",
+      "text": "Porque se ocupan niveles más alejados.",
       "correct": true
     },
     {

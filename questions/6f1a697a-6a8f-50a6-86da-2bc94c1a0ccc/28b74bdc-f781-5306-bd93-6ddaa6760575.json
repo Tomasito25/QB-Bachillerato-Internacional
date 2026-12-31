@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "28b74bdc-f781-5306-bd93-6ddaa6760575",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es un antígeno?",
-  "explanation": "Los antígenos son moléculas de reconocimiento. Los glóbulos rojos también tienen antígenos, como los del sistema ABO y el factor Rh.",
+  "explanation": "Respuesta completa: Una molécula, normalmente de la superficie de un patógeno o de una célula, que provoca la producción de anticuerpos.\n\nLos antígenos son moléculas de reconocimiento. Los glóbulos rojos también tienen antígenos, como los del sistema ABO y el factor Rh.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:06.000Z",
-  "updatedAt": "2026-11-13T05:52:06.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -40,7 +40,7 @@
     },
     {
       "id": "d",
-      "text": "Una molécula, normalmente de la superficie de un patógeno o de una célula, que provoca la producción de anticuerpos.",
+      "text": "Una molécula que provoca la producción de anticuerpos.",
       "correct": true
     }
   ],

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "dd9bf1f1-39df-5ec6-885d-08fdcb2daf93",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué los halogenoalcanos son útiles en síntesis orgánica?",
-  "explanation": "A partir de un halogenoalcano se obtienen alcoholes, aminas y otros compuestos.",
+  "explanation": "Respuesta completa: Porque el halógeno se puede sustituir por otros grupos funcionales mediante nucleófilos.\n\nA partir de un halogenoalcano se obtienen alcoholes, aminas y otros compuestos.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:38.000Z",
-  "updatedAt": "2026-11-13T05:51:38.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Porque el halógeno se puede sustituir por otros grupos funcionales mediante nucleófilos.",
+      "text": "Porque el halógeno se puede sustituir.",
       "correct": true
     },
     {

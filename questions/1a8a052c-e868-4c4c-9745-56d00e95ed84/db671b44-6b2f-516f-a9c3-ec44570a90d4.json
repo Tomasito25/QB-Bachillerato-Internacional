@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "db671b44-6b2f-516f-a9c3-ec44570a90d4",
-  "rev": 1,
-  "statement": "El etanol (C₂H₅OH, $46\\,\\text{g mol}^{-1}$) hierve a $78\\,°\\text{C}$ y el propano (C₃H₈, $44\\,\\text{g mol}^{-1}$), a $−42 °C$. ¿Qué explica la diferencia?",
-  "explanation": "Con masas molares parecidas, el tipo de fuerza intermolecular decide: los puentes de hidrógeno son mucho más fuertes que las fuerzas de London.",
+  "rev": 2,
+  "statement": "El etanol (C₂H₅OH, $46\\,\\text{g mol}^{-1}$) hierve a $78\\,°\\text{C}$ y el propano (C₃H₈, $44\\,\\text{g mol}^{-1}$), a $-42\\,°\\text{C}$. ¿Qué explica la diferencia?",
+  "explanation": "Respuesta completa: Entre las moléculas de etanol hay puentes de hidrógeno; entre las de propano, solo fuerzas de London.\n\nCon masas molares parecidas, el tipo de fuerza intermolecular decide: los puentes de hidrógeno son mucho más fuertes que las fuerzas de London.",
   "images": [],
   "difficulty": 3,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:38.000Z",
-  "updatedAt": "2026-11-13T05:51:38.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Entre las moléculas de etanol hay puentes de hidrógeno; entre las de propano, solo fuerzas de London.",
+      "text": "El etanol forma puentes de hidrógeno.",
       "correct": true
     },
     {

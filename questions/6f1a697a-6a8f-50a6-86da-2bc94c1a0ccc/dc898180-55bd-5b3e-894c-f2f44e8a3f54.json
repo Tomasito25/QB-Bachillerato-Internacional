@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "dc898180-55bd-5b3e-894c-f2f44e8a3f54",
-  "rev": 1,
+  "rev": 2,
   "statement": "Según el concepto biológico de especie, ¿cuándo pertenecen dos organismos a la misma especie?",
-  "explanation": "El criterio es reproductivo: cruzamiento natural con descendencia fértil. El aspecto puede engañar, por ejemplo entre machos y hembras o entre razas de perro.",
+  "explanation": "Respuesta completa: Cuando pueden cruzarse en la naturaleza y tener descendencia fértil.\n\nEl criterio es reproductivo: cruzamiento natural con descendencia fértil. El aspecto puede engañar, por ejemplo entre machos y hembras o entre razas de perro.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:45.000Z",
-  "updatedAt": "2026-11-13T05:55:45.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "Cuando pueden cruzarse en la naturaleza y tener descendencia fértil.",
+      "text": "Cuando pueden tener descendencia fértil.",
       "correct": true
     }
   ],

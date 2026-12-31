@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "7e19337c-6413-5d59-9cf0-ef5f14b42f17",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué el carbonato de calcio en polvo reacciona más deprisa con un ácido que en trozos grandes?",
-  "explanation": "Solo reaccionan las partículas de la superficie del sólido.",
+  "explanation": "Respuesta completa: El polvo tiene mucha más superficie expuesta, así que hay más choques por segundo con el ácido.\n\nSolo reaccionan las partículas de la superficie del sólido.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:01.000Z",
-  "updatedAt": "2026-11-13T05:51:01.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "b",
-      "text": "El polvo tiene mucha más superficie expuesta, así que hay más choques por segundo con el ácido.",
+      "text": "El polvo tiene mucha más superficie expuesta.",
       "correct": true
     },
     {

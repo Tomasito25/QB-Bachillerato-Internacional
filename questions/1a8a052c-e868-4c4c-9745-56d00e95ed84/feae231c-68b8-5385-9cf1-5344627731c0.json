@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "feae231c-68b8-5385-9cf1-5344627731c0",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es el enlace metálico?",
   "explanation": "Los electrones de valencia no pertenecen a un átomo concreto: se mueven por toda la red.",
   "images": [],
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:47.000Z",
-  "updatedAt": "2026-11-13T05:51:47.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -40,7 +40,7 @@
     },
     {
       "id": "d",
-      "text": "La atracción electrostática entre una red de cationes y un mar de electrones deslocalizados.",
+      "text": "La atracción entre cationes y electrones deslocalizados.",
       "correct": true
     }
   ],

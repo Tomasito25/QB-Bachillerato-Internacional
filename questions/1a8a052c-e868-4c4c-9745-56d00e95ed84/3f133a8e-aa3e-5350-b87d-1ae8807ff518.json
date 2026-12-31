@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "3f133a8e-aa3e-5350-b87d-1ae8807ff518",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué el punto de fusión aumenta del sodio al magnesio y al aluminio?",
   "explanation": "Na⁺, Mg²⁺ y Al³⁺ aportan 1, 2 y 3 electrones al mar de electrones.",
   "images": [],
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:53.000Z",
-  "updatedAt": "2026-11-13T05:50:53.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Aumenta la carga de los cationes y el número de electrones deslocalizados, y disminuye el radio.",
+      "text": "Aumentan la carga del catión y los electrones deslocalizados.",
       "correct": true
     },
     {
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "Aumentan las fuerzas de London entre átomos.",
+      "text": "Aumentan las fuerzas de London entre los átomos de cada metal.",
       "correct": false
     },
     {

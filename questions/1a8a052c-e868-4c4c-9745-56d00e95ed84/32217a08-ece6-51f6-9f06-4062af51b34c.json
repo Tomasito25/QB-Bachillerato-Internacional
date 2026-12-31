@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "32217a08-ece6-51f6-9f06-4062af51b34c",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué tienen en común los elementos de un mismo grupo?",
-  "explanation": "Los elementos del grupo 17 tienen siete electrones de valencia (ns² np⁵).",
+  "explanation": "Respuesta completa: El mismo número de electrones de valencia, y por eso propiedades químicas parecidas.\n\nLos elementos del grupo 17 tienen siete electrones de valencia (ns² np⁵).",
   "images": [],
   "difficulty": 1,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:44.000Z",
-  "updatedAt": "2026-11-13T05:50:44.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "El mismo número de electrones de valencia, y por eso propiedades químicas parecidas.",
+      "text": "El mismo número de electrones de valencia.",
       "correct": true
     }
   ],

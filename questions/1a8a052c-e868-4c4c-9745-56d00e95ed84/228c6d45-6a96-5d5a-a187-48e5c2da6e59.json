@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "228c6d45-6a96-5d5a-a187-48e5c2da6e59",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué diferencia un ácido fuerte de uno débil?",
-  "explanation": "Fuerte y débil se refieren al grado de ionización; concentrado y diluido, a la cantidad de soluto por volumen.",
+  "explanation": "Respuesta completa: El ácido fuerte se ioniza casi por completo en agua; el débil, solo en pequeña parte.\n\nFuerte y débil se refieren al grado de ionización; concentrado y diluido, a la cantidad de soluto por volumen.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:44.000Z",
-  "updatedAt": "2026-11-13T05:50:44.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "El ácido fuerte se ioniza casi por completo en agua; el débil, solo en pequeña parte.",
+      "text": "El ácido fuerte se ioniza casi por completo.",
       "correct": true
     },
     {

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "e62b31c0-d126-5420-80cf-82de67d86bd8",
-  "rev": 1,
+  "rev": 2,
   "statement": "Un macrófago engloba una bacteria en una vacuola y luego fusiona lisosomas con ella. ¿Qué ventaja tiene este mecanismo?",
-  "explanation": "La vacuola fagocítica es un compartimento temporal en el que las enzimas de los lisosomas actúan concentradas y aisladas.",
+  "explanation": "Respuesta completa: La bacteria se digiere en un compartimento cerrado, con las enzimas concentradas y sin dañar al macrófago.\n\nLa vacuola fagocítica es un compartimento temporal en el que las enzimas de los lisosomas actúan concentradas y aisladas.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:45.000Z",
-  "updatedAt": "2026-11-13T05:55:45.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -40,7 +40,7 @@
     },
     {
       "id": "d",
-      "text": "La bacteria se digiere en un compartimento cerrado, con las enzimas concentradas y sin dañar al macrófago.",
+      "text": "La bacteria se digiere sin que las enzimas dañen al macrófago.",
       "correct": true
     }
   ],

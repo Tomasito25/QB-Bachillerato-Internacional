@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "3cc27c35-fdaf-55ef-bcd8-1fd718c59521",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es la evolución?",
   "explanation": "Evolucionan las poblaciones, no los individuos, y solo cuentan los cambios que se heredan.",
   "images": [],
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:41.000Z",
-  "updatedAt": "2026-11-13T05:52:41.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "El cambio en las características heredables de una población a lo largo de las generaciones.",
+      "text": "El cambio en las características heredables de una población.",
       "correct": true
     },
     {

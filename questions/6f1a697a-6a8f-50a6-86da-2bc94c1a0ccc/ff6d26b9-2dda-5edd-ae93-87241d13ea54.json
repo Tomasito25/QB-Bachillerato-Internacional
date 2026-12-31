@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "ff6d26b9-2dda-5edd-ae93-87241d13ea54",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué le ocurre al ADN molde tras la transcripción?",
-  "explanation": "La transcripción no altera la secuencia del ADN; por eso un gen puede expresarse una y otra vez.",
+  "explanation": "Respuesta completa: Vuelve a formar la doble hélice sin cambios, y el gen se puede transcribir muchas veces.\n\nLa transcripción no altera la secuencia del ADN; por eso un gen puede expresarse una y otra vez.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:53.000Z",
-  "updatedAt": "2026-11-13T05:55:53.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -35,7 +35,7 @@
     },
     {
       "id": "c",
-      "text": "Vuelve a formar la doble hélice sin cambios, y el gen se puede transcribir muchas veces.",
+      "text": "Vuelve a formar la doble hélice sin cambios.",
       "correct": true
     },
     {

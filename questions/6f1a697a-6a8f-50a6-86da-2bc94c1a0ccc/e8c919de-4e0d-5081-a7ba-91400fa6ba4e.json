@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "e8c919de-4e0d-5081-a7ba-91400fa6ba4e",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Cuál de estas es una adaptación de una planta contra los herbívoros?",
   "explanation": "Las plantas se defienden con barreras físicas (espinas, pelos) y químicas (toxinas, taninos). Los herbívoros, a su vez, desarrollan formas de evitarlas o tolerarlas.",
   "images": [],
@@ -20,18 +20,18 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:45.000Z",
-  "updatedAt": "2026-11-13T05:55:45.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Producir sustancias tóxicas o de sabor amargo en sus hojas.",
+      "text": "Producir sustancias tóxicas en las hojas.",
       "correct": true
     },
     {
       "id": "b",
-      "text": "Florecer durante todo el año.",
+      "text": "Florecer sin interrupción durante todo el año.",
       "correct": false
     },
     {

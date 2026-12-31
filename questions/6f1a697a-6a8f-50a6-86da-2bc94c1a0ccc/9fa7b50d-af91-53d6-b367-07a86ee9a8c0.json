@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "9fa7b50d-af91-53d6-b367-07a86ee9a8c0",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué consecuencia puede tener el calentamiento del agua superficial en las zonas de afloramiento?",
-  "explanation": "Una capa superficial cálida y menos densa dificulta la mezcla con el agua fría y rica en nutrientes de abajo.",
+  "explanation": "Respuesta completa: Se reduce la subida de aguas profundas ricas en nutrientes y disminuye la productividad del plancton y de la pesca.\n\nUna capa superficial cálida y menos densa dificulta la mezcla con el agua fría y rica en nutrientes de abajo.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:57.000Z",
-  "updatedAt": "2026-11-13T05:53:57.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "Se reduce la subida de aguas profundas ricas en nutrientes y disminuye la productividad del plancton y de la pesca.",
+      "text": "Suben menos nutrientes y baja la productividad del plancton.",
       "correct": true
     },
     {

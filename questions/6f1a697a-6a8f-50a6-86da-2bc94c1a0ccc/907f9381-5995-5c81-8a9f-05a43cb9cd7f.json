@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "907f9381-5995-5c81-8a9f-05a43cb9cd7f",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es un impulso nervioso?",
-  "explanation": "El impulso es eléctrico porque se debe al movimiento de iones a través de la membrana, no al de electrones.",
+  "explanation": "Respuesta completa: Un potencial de acción: un cambio rápido del potencial de membrana, por el movimiento de iones con carga positiva, que se propaga a lo largo de la fibra.\n\nEl impulso es eléctrico porque se debe al movimiento de iones a través de la membrana, no al de electrones.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:50.000Z",
-  "updatedAt": "2026-11-13T05:53:50.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,7 +36,7 @@
     },
     {
       "id": "c",
-      "text": "Un potencial de acción: un cambio rápido del potencial de membrana, por el movimiento de iones con carga positiva, que se propaga a lo largo de la fibra.",
+      "text": "Un cambio rápido del potencial de membrana que se propaga.",
       "correct": true
     },
     {

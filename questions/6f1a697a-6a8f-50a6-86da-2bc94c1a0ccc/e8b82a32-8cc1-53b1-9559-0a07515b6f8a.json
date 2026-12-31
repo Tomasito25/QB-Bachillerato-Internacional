@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "e8b82a32-8cc1-53b1-9559-0a07515b6f8a",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Cuál es una función de la mitosis?",
-  "explanation": "La mitosis también sirve para la reproducción asexual. La meiosis produce células haploides y variación genética.",
+  "explanation": "Respuesta completa: El crecimiento y la reparación de tejidos, con células hijas genéticamente idénticas.\n\nLa mitosis también sirve para la reproducción asexual. La meiosis produce células haploides y variación genética.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -21,7 +21,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:45.000Z",
-  "updatedAt": "2026-11-13T05:55:45.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -32,7 +32,7 @@
     },
     {
       "id": "b",
-      "text": "El crecimiento y la reparación de tejidos, con células hijas genéticamente idénticas.",
+      "text": "El crecimiento y la reparación de tejidos.",
       "correct": true
     },
     {

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "329b8559-8124-5d9f-9e45-c6021bb890af",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué supone el modelo del gas ideal?",
-  "explanation": "Es un modelo: ningún gas real lo cumple del todo, pero muchos se acercan en condiciones habituales.",
+  "explanation": "Respuesta completa: Partículas de volumen despreciable, sin fuerzas entre ellas, con choques elásticos.\n\nEs un modelo: ningún gas real lo cumple del todo, pero muchos se acercan en condiciones habituales.",
   "images": [],
   "difficulty": 1,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:44.000Z",
-  "updatedAt": "2026-11-13T05:50:44.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "Partículas de volumen despreciable, sin fuerzas entre ellas, con choques elásticos.",
+      "text": "Partículas sin volumen ni fuerzas entre ellas.",
       "correct": true
     }
   ],

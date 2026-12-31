@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "2aa75e59-8f28-5f18-9d3a-ef32d08f78e0",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué es la selección natural?",
-  "explanation": "Es el mecanismo principal del cambio evolutivo.",
+  "explanation": "Respuesta completa: El proceso por el que los individuos mejor adaptados sobreviven y se reproducen más, de modo que sus alelos se hacen más frecuentes.\n\nEs el mecanismo principal del cambio evolutivo.",
   "images": [],
   "difficulty": 1,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:06.000Z",
-  "updatedAt": "2026-11-13T05:52:06.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "b",
-      "text": "El proceso por el que los individuos mejor adaptados sobreviven y se reproducen más, de modo que sus alelos se hacen más frecuentes.",
+      "text": "La mayor supervivencia y reproducción de los mejor adaptados.",
       "correct": true
     },
     {

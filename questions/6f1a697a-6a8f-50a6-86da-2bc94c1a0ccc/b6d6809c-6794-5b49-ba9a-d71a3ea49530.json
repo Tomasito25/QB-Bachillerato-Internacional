@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "b6d6809c-6794-5b49-ba9a-d71a3ea49530",
-  "rev": 1,
+  "rev": 2,
   "statement": "La ADN polimerasa de la bacteria *Thermus aquaticus*, que vive en fuentes termales, funciona a $72\\,°\\text{C}$. ¿Qué explica mejor esta propiedad?",
-  "explanation": "Las proteínas de los termófilos usan los mismos 20 aminoácidos, pero su secuencia da una estructura más estable frente al calor.",
+  "explanation": "Respuesta completa: Su estructura se mantiene gracias a más enlaces que resisten la agitación térmica, así que no se desnaturaliza a esa temperatura.\n\nLas proteínas de los termófilos usan los mismos 20 aminoácidos, pero su secuencia da una estructura más estable frente al calor.",
   "images": [],
   "difficulty": 3,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:54:25.000Z",
-  "updatedAt": "2026-11-13T05:54:25.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "b",
-      "text": "Su estructura se mantiene gracias a más enlaces que resisten la agitación térmica, así que no se desnaturaliza a esa temperatura.",
+      "text": "Tiene más enlaces que mantienen su estructura.",
       "correct": true
     },
     {

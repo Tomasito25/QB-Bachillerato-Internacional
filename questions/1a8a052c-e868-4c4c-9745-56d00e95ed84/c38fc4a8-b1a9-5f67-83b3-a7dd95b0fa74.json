@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "c38fc4a8-b1a9-5f67-83b3-a7dd95b0fa74",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué caracteriza a un equilibrio dinámico?",
-  "explanation": "A nivel macroscópico parece que no pasa nada, pero las partículas siguen reaccionando en los dos sentidos.",
+  "explanation": "Respuesta completa: Las reacciones directa e inversa continúan a la misma velocidad y las concentraciones no cambian.\n\nA nivel macroscópico parece que no pasa nada, pero las partículas siguen reaccionando en los dos sentidos.",
   "images": [],
   "difficulty": 1,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:31.000Z",
-  "updatedAt": "2026-11-13T05:51:31.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "b",
-      "text": "Las reacciones directa e inversa continúan a la misma velocidad y las concentraciones no cambian.",
+      "text": "Las dos reacciones siguen a la misma velocidad.",
       "correct": true
     },
     {

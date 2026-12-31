@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "dcfc06c0-4a89-5403-80a3-bdf99d7aa0d8",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué la fusión del hielo marino acelera el calentamiento global?",
-  "explanation": "Es una retroalimentación positiva: el calentamiento funde el hielo, y la menor reflexión aumenta el calentamiento.",
+  "explanation": "Respuesta completa: El agua oscura absorbe más radiación solar que el hielo, que la refleja, y el calentamiento aumenta.\n\nEs una retroalimentación positiva: el calentamiento funde el hielo, y la menor reflexión aumenta el calentamiento.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:45.000Z",
-  "updatedAt": "2026-11-13T05:55:45.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "El agua oscura absorbe más radiación solar que el hielo, que la refleja, y el calentamiento aumenta.",
+      "text": "El agua oscura absorbe más radiación que el hielo.",
       "correct": true
     },
     {

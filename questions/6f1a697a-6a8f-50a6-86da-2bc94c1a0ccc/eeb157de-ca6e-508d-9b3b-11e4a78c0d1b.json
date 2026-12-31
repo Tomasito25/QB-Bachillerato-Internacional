@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "eeb157de-ca6e-508d-9b3b-11e4a78c0d1b",
-  "rev": 1,
+  "rev": 2,
   "statement": "Un levantador de pesas desarrolla una gran musculatura con el entrenamiento. ¿Por qué este cambio no es evolución?",
-  "explanation": "Los cambios que un individuo adquiere durante su vida no modifican el ADN de sus gametos, así que no pasan a la siguiente generación.",
+  "explanation": "Respuesta completa: Porque es un carácter adquirido que no se transmite a los descendientes por los genes.\n\nLos cambios que un individuo adquiere durante su vida no modifican el ADN de sus gametos, así que no pasan a la siguiente generación.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:53.000Z",
-  "updatedAt": "2026-11-13T05:55:53.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -40,7 +40,7 @@
     },
     {
       "id": "d",
-      "text": "Porque es un carácter adquirido que no se transmite a los descendientes por los genes.",
+      "text": "Porque es un carácter adquirido que no se hereda.",
       "correct": true
     }
   ],

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "0f2ddfcd-deaa-5a9a-8da7-87832747f3bd",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué aumenta la presión de un gas en un recipiente rígido al calentarlo?",
-  "explanation": "La presión se debe a los choques de las partículas con las paredes del recipiente.",
+  "explanation": "Respuesta completa: Las partículas se mueven más deprisa y chocan con las paredes con más frecuencia y más fuerza.\n\nLa presión se debe a los choques de las partículas con las paredes del recipiente.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:44.000Z",
-  "updatedAt": "2026-11-13T05:50:44.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -36,12 +36,12 @@
     },
     {
       "id": "c",
-      "text": "Las partículas se mueven más deprisa y chocan con las paredes con más frecuencia y más fuerza.",
+      "text": "Las partículas chocan más y con más fuerza.",
       "correct": true
     },
     {
       "id": "d",
-      "text": "Las partículas se atraen más entre sí.",
+      "text": "Las partículas se atraen más entre sí al calentarse.",
       "correct": false
     }
   ],

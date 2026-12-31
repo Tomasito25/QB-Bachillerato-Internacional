@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "76c392a6-fb6a-5d91-a630-58327eec8201",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué disminuye el radio atómico a lo largo de un periodo, de izquierda a derecha?",
-  "explanation": "La pantalla de los electrones internos apenas cambia en un periodo, así que la carga nuclear efectiva aumenta.",
+  "explanation": "Respuesta completa: Aumenta la carga nuclear y los electrones, en el mismo nivel, son atraídos con más fuerza.\n\nLa pantalla de los electrones internos apenas cambia en un periodo, así que la carga nuclear efectiva aumenta.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -20,13 +20,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:01.000Z",
-  "updatedAt": "2026-11-13T05:51:01.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Aumenta la carga nuclear y los electrones, en el mismo nivel, son atraídos con más fuerza.",
+      "text": "Aumenta la carga nuclear en el mismo nivel.",
       "correct": true
     },
     {

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "4de9491c-0bdd-5aa7-b988-d95641a814d4",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Qué genera la fuerza que hace subir el agua por el xilema durante el día?",
   "explanation": "El agua que se evapora en las hojas se repone desde el xilema; la cohesión transmite el tirón hasta las raíces.",
   "images": [],
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:49.000Z",
-  "updatedAt": "2026-11-13T05:52:49.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "La transpiración en las hojas, que crea una tensión que tira de la columna de agua.",
+      "text": "La tensión que crea la transpiración en las hojas.",
       "correct": true
     }
   ],

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "91926faa-c462-505b-a7ad-2505e2280ab0",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué los antibióticos no sirven contra las enfermedades causadas por virus?",
-  "explanation": "Los virus usan la maquinaria de la célula hospedadora, que es eucariota; un fármaco que la bloqueara dañaría también a nuestras células.",
+  "explanation": "Respuesta completa: Porque actúan sobre procesos propios de las bacterias, como la síntesis de su pared, y los virus no los tienen.\n\nLos virus usan la maquinaria de la célula hospedadora, que es eucariota; un fármaco que la bloqueara dañaría también a nuestras células.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:53:50.000Z",
-  "updatedAt": "2026-11-13T05:53:50.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "Porque actúan sobre procesos propios de las bacterias, como la síntesis de su pared, y los virus no los tienen.",
+      "text": "Porque actúan sobre procesos que solo tienen las bacterias.",
       "correct": true
     }
   ],

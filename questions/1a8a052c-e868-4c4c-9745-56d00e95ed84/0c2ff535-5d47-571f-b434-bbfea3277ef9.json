@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "0c2ff535-5d47-571f-b434-bbfea3277ef9",
-  "rev": 1,
+  "rev": 2,
   "statement": "C(s) + O₂(g) → CO₂(g), $\\Delta H = -394\\,\\text{kJ}$.\n\nCO(g) + ½O₂(g) → CO₂(g), $\\Delta H = -283\\,\\text{kJ}$.\n\n¿Cuál es $\\Delta H$ de C(s) + ½O₂(g) → CO(g)?",
   "explanation": "Se suma la primera ecuación y la inversa de la segunda: $-394 + 283 = -111\\,\\text{kJ}$. Es una reacción imposible de medir directamente, porque siempre se forma algo de CO₂.",
   "images": [],
@@ -20,18 +20,18 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:50:44.000Z",
-  "updatedAt": "2026-11-13T05:50:44.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "$−677 kJ$",
+      "text": "$-677\\,\\text{kJ}$",
       "correct": false
     },
     {
       "id": "b",
-      "text": "$−111 kJ$",
+      "text": "$-111\\,\\text{kJ}$",
       "correct": true
     },
     {

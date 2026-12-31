@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "48ee8840-896d-5aef-bc8b-a4998dd98af9",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué vía se transmite el VIH?",
-  "explanation": "El virus no sobrevive bien fuera del cuerpo; se transmite por sangre, fluidos sexuales y de madre a hijo.",
+  "explanation": "Respuesta completa: Por fluidos corporales, como la sangre o el semen, por ejemplo en relaciones sexuales sin protección.\n\nEl virus no sobrevive bien fuera del cuerpo; se transmite por sangre, fluidos sexuales y de madre a hijo.",
   "images": [],
   "difficulty": 1,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:41.000Z",
-  "updatedAt": "2026-11-13T05:52:41.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -31,12 +31,12 @@
     },
     {
       "id": "b",
-      "text": "Por fluidos corporales, como la sangre o el semen, por ejemplo en relaciones sexuales sin protección.",
+      "text": "Por fluidos corporales, como la sangre o el semen.",
       "correct": true
     },
     {
       "id": "c",
-      "text": "Por compartir cubiertos o vasos.",
+      "text": "Por compartir cubiertos, vasos o toallas con otra persona.",
       "correct": false
     },
     {

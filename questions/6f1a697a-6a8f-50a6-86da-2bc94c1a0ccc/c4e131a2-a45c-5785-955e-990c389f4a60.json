@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "c4e131a2-a45c-5785-955e-990c389f4a60",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Cómo vuelve la sangre al corazón por las venas de las piernas, si la presión allí es baja?",
-  "explanation": "Al contraerse, los músculos de alrededor aprietan las venas; las válvulas solo dejan pasar la sangre hacia el corazón.",
+  "explanation": "Respuesta completa: Los músculos esqueléticos comprimen las venas y las válvulas impiden que la sangre retroceda.\n\nAl contraerse, los músculos de alrededor aprietan las venas; las válvulas solo dejan pasar la sangre hacia el corazón.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:26.000Z",
-  "updatedAt": "2026-11-13T05:55:26.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "Los músculos esqueléticos comprimen las venas y las válvulas impiden que la sangre retroceda.",
+      "text": "Los músculos comprimen las venas, que tienen válvulas.",
       "correct": true
     }
   ],

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "1609dc37-f4d3-54fb-b5a7-35c1761d2cf8",
-  "rev": 1,
+  "rev": 2,
   "statement": "Dos personas cualesquiera comparten más del 99 % de su secuencia de ADN. ¿De dónde procede sobre todo la variación genética entre ellas?",
   "explanation": "Los individuos de una especie tienen los mismos genes. Las diferencias son, sobre todo, variantes de una sola base (SNP) que dan distintos alelos.",
   "images": [],
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:55.000Z",
-  "updatedAt": "2026-11-13T05:51:55.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -41,7 +41,7 @@
     },
     {
       "id": "d",
-      "text": "De diferencias en bases sueltas repartidas por el genoma (polimorfismos de un solo nucleótido).",
+      "text": "De diferencias en bases sueltas repartidas por el genoma.",
       "correct": true
     }
   ],

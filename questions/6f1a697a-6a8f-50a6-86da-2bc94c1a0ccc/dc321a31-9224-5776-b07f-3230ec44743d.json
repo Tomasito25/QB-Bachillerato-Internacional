@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "dc321a31-9224-5776-b07f-3230ec44743d",
-  "rev": 1,
+  "rev": 2,
   "statement": "La foca anillada (*Pusa hispida*) vive en aguas árticas y tiene una gruesa capa de grasa bajo la piel. ¿Qué propiedad del agua hace que esta adaptación sea tan importante?",
   "explanation": "El agua conduce el calor unas 25 veces mejor que el aire. La grasa es mala conductora y reduce la pérdida de calor hacia el agua fría.",
   "images": [],
@@ -21,7 +21,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:45.000Z",
-  "updatedAt": "2026-11-13T05:55:45.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -42,7 +42,7 @@
     },
     {
       "id": "d",
-      "text": "Su conductividad térmica es mucho mayor que la del aire, así que el cuerpo pierde calor muy deprisa en el agua.",
+      "text": "Su conductividad térmica es alta, así que el cuerpo pierde calor deprisa.",
       "correct": true
     }
   ],

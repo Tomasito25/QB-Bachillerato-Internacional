@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "b573a5a3-4f97-58ad-943a-e45beefa6f71",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Por qué hace falta luz ultravioleta para que el metano reaccione con el cloro?",
-  "explanation": "En la oscuridad, la mezcla apenas reacciona.",
+  "explanation": "Respuesta completa: Porque aporta la energía necesaria para romper homolíticamente el enlace Cl–Cl y formar radicales.\n\nEn la oscuridad, la mezcla apenas reacciona.",
   "images": [],
   "difficulty": 2,
   "subjectId": "1a8a052c-e868-4c4c-9745-56d00e95ed84",
@@ -19,13 +19,13 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:51:31.000Z",
-  "updatedAt": "2026-11-13T05:51:31.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
     {
       "id": "a",
-      "text": "Porque aporta la energía necesaria para romper homolíticamente el enlace Cl–Cl y formar radicales.",
+      "text": "Porque rompe el enlace Cl–Cl en radicales.",
       "correct": true
     },
     {

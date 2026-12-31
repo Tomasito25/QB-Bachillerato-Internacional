@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "60485aad-84f1-5151-b721-b4ad1bc1ffc5",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿Cómo se unen los nucleótidos para formar una cadena de ARN?",
-  "explanation": "Cada unión es una condensación entre el azúcar de un nucleótido y el fosfato del siguiente. Así se forma el esqueleto de azúcar y fosfato, con las bases hacia un lado.",
+  "explanation": "Respuesta completa: Por reacciones de condensación entre el azúcar de un nucleótido y el fosfato del siguiente, con liberación de agua.\n\nCada unión es una condensación entre el azúcar de un nucleótido y el fosfato del siguiente. Así se forma el esqueleto de azúcar y fosfato, con las bases hacia un lado.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:52:57.000Z",
-  "updatedAt": "2026-11-13T05:52:57.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "b",
-      "text": "Por reacciones de condensación entre el azúcar de un nucleótido y el fosfato del siguiente, con liberación de agua.",
+      "text": "Por condensación entre el azúcar de uno y el fosfato del siguiente.",
       "correct": true
     },
     {

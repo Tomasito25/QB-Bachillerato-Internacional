@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "ce4f5cac-5715-5f0b-a8a3-f47f0f92c54d",
-  "rev": 1,
+  "rev": 2,
   "statement": "¿De dónde obtienen la energía los descomponedores?",
-  "explanation": "Al descomponer la materia orgánica, liberan nutrientes inorgánicos que vuelven a usar los productores.",
+  "explanation": "Respuesta completa: De los compuestos de carbono de la materia orgánica muerta, como restos y excrementos.\n\nAl descomponer la materia orgánica, liberan nutrientes inorgánicos que vuelven a usar los productores.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -19,7 +19,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:35.000Z",
-  "updatedAt": "2026-11-13T05:55:35.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -35,7 +35,7 @@
     },
     {
       "id": "c",
-      "text": "De los compuestos de carbono de la materia orgánica muerta, como restos y excrementos.",
+      "text": "De la materia orgánica muerta.",
       "correct": true
     },
     {

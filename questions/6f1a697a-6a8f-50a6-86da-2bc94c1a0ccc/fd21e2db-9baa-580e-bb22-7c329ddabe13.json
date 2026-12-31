@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "fd21e2db-9baa-580e-bb22-7c329ddabe13",
-  "rev": 1,
+  "rev": 2,
   "statement": "Las alas de las aves y las de los insectos sirven para volar, pero tienen una estructura y un origen muy diferentes. ¿Qué explica su semejanza?",
-  "explanation": "Son estructuras análogas: tienen la misma función, pero un origen evolutivo independiente.",
+  "explanation": "Respuesta completa: La evolución convergente: presiones de selección parecidas producen soluciones parecidas en linajes no emparentados.\n\nSon estructuras análogas: tienen la misma función, pero un origen evolutivo independiente.",
   "images": [],
   "difficulty": 2,
   "subjectId": "6f1a697a-6a8f-50a6-86da-2bc94c1a0ccc",
@@ -20,7 +20,7 @@
     "id": 179742599
   },
   "createdAt": "2026-11-13T05:55:53.000Z",
-  "updatedAt": "2026-11-13T05:55:53.000Z",
+  "updatedAt": "2026-12-31T12:00:00.000Z",
   "license": "CC-BY-SA-4.0",
   "type": "mcq",
   "answers": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "b",
-      "text": "La evolución convergente: presiones de selección parecidas producen soluciones parecidas en linajes no emparentados.",
+      "text": "La evolución convergente ante presiones parecidas.",
       "correct": true
     },
     {
