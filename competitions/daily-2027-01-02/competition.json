@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-02",
+  "code": "DIA-20270102",
+  "type": "daily",
+  "title": "Reto diario · 2027-01-02",
+  "createdBy": null,
+  "createdAt": "2027-01-02T05:39:48.193Z",
+  "filters": {},
+  "questionCount": 10,
+  "durationSec": 600,
+  "seed": "4809325c2c28e903b4732ad9e8de67647948c3339e165eea987320f58a823d16",
+  "questionIds": [
+    "34027816-b563-5d3b-98ce-d2c912648ec5",
+    "b55ba8b0-8ce1-52a0-bcf6-3d11cd3dc0c2",
+    "efb98993-4f8d-59db-80a9-1a73de5e9bef",
+    "7a409b47-b83d-52b9-89c7-0efb84ff0f09",
+    "56c1bccb-a9b5-5d72-b967-b26ae5693b6d",
+    "97feb31b-4fe6-5801-835d-ad0cc2cbab5e",
+    "9c8667f1-ddad-503d-bf76-7d531e82e2c7",
+    "77324d96-6e71-519d-a3d9-285f278e45cd",
+    "641a0d2e-4542-582b-a2c5-348d2f5fff10",
+    "44547d2c-6070-5eab-bf2b-e814fe4acb33"
+  ],
+  "opensAt": "2027-01-02T00:00:00.000Z",
+  "closesAt": "2027-01-03T00:00:00.000Z",
+  "maxParticipants": null,
+  "invited": []
+}
